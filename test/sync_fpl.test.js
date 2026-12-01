@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { computeGwPts } = require('../sync_fpl');
+const { computeGwPts, resolveCaptain } = require('../sync_fpl');
 
 test('computeGwPts: finished GWs net the hit from row.points', () => {
   const rows = [
@@ -70,4 +70,36 @@ test('computeGwPts: sum(gwPts) always equals mTotal regardless of hit pattern (t
     const { gwPts } = computeGwPts(rows, currentGW, mTotal);
     assert.equal(gwPts.reduce((a, b) => a + b, 0), mTotal, `mismatch for ${JSON.stringify({ rows, currentGW, mTotal })}`);
   }
+});
+
+const playerMap = { 1: { web_name: 'Captain' }, 2: { web_name: 'ViceCaptain' } };
+
+test('resolveCaptain: captain played — uses the captain, not the vice', () => {
+  const picks = [{ element: 1, is_captain: true, is_vice_captain: false }, { element: 2, is_captain: false, is_vice_captain: true }];
+  const live = { 1: { points: 12, minutes: 90 }, 2: { points: 4, minutes: 90 } };
+  assert.deepEqual(resolveCaptain(picks, live, playerMap), { name: 'Captain', points: 12 });
+});
+
+test('resolveCaptain: captain did not play (0 minutes) — falls back to the vice-captain', () => {
+  const picks = [{ element: 1, is_captain: true, is_vice_captain: false }, { element: 2, is_captain: false, is_vice_captain: true }];
+  const live = { 1: { points: 0, minutes: 0 }, 2: { points: 8, minutes: 90 } };
+  assert.deepEqual(resolveCaptain(picks, live, playerMap), { name: 'ViceCaptain', points: 8 });
+});
+
+test('resolveCaptain: neither captain nor vice-captain played — armband still goes to the vice (FPL\'s own rule), scoring 0', () => {
+  const picks = [{ element: 1, is_captain: true, is_vice_captain: false }, { element: 2, is_captain: false, is_vice_captain: true }];
+  const live = { 1: { points: 0, minutes: 0 }, 2: { points: 0, minutes: 0 } };
+  assert.deepEqual(resolveCaptain(picks, live, playerMap), { name: 'ViceCaptain', points: 0 });
+});
+
+test('resolveCaptain: no vice-captain pick present at all (malformed data) returns null, not a crash', () => {
+  const picks = [{ element: 1, is_captain: true, is_vice_captain: false }];
+  const live = { 1: { points: 0, minutes: 0 } };
+  assert.equal(resolveCaptain(picks, live, playerMap), null);
+});
+
+test('resolveCaptain: no live data for the captain at all (missing from the live map) treats them as not having played', () => {
+  const picks = [{ element: 1, is_captain: true, is_vice_captain: false }, { element: 2, is_captain: false, is_vice_captain: true }];
+  const live = { 2: { points: 6, minutes: 90 } };
+  assert.deepEqual(resolveCaptain(picks, live, playerMap), { name: 'ViceCaptain', points: 6 });
 });

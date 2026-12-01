@@ -77,8 +77,33 @@ function computeGwPts(rows, currentGW, mTotal) {
   return { gwPts, gwHits };
 }
 
+// Resolves a GW's effective captain (post-vice-captain-fallback) and the raw
+// points they scored that GW, from a picks payload and that GW's
+// live-points-by-element map. Shared by the current-GW resolution in the main
+// per-manager loop and the season-long captain-log backfill below, so the
+// "did the captain actually play" rule only lives in one place.
+function resolveCaptain(rawPicks, liveByElementForGw, playerMap) {
+  const capPick = rawPicks.find(p => p.is_captain);
+  const vcPick = rawPicks.find(p => p.is_vice_captain);
+  const capMinutes = capPick ? (liveByElementForGw[capPick.element] || {}).minutes || 0 : 0;
+  const effectiveId = capMinutes > 0 ? (capPick && capPick.element) : (vcPick && vcPick.element);
+  if (!effectiveId) return null;
+  const pl = playerMap[effectiveId] || {};
+  return { name: pl.web_name || 'Unknown', points: (liveByElementForGw[effectiveId] || {}).points || 0 };
+}
+
 async function sync() {
   console.log(`Syncing live points for league ${LEAGUE_ID}...`);
+
+  // Season-long captain log, for the end-of-season "Captain of the Season"
+  // award — fpl_data.json is fully regenerated every run, so carry the log
+  // forward from the previous run rather than losing it. A finished GW's
+  // picks/points never change, so once a GW is logged for a manager it's
+  // never re-fetched — only the very first run after this shipped pays the
+  // cost of backfilling the season so far.
+  let captainLog = {};
+  try { captainLog = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8')).captainLog || {}; } catch {}
+  const liveDataCache = {}; // gw -> live elements, shared across managers' backfills
 
   // 1) Global player data — always available, loaded first so it survives an
   //    empty/broken league below.
@@ -273,6 +298,28 @@ async function sync() {
     const captain = currentPicks.find(p => p.is_captain);
     const squadValue = currentPicks.reduce((a, p) => a + (p.cost || 0), 0);
 
+    // Log this GW's effective captain + their raw points (reusing the same
+    // picks/live data already fetched above), then backfill any earlier
+    // finished GW this manager's log is still missing (first run after this
+    // shipped, or a manager who joined mid-season).
+    if (!captainLog[m.entry]) captainLog[m.entry] = {};
+    if (squadGW) {
+      const effCurrent = currentPicks.find(p => p.is_effective_captain);
+      if (effCurrent) captainLog[m.entry][squadGW] = { name: effCurrent.name, points: effCurrent.live_pts };
+    }
+    for (let gw = 1; gw < currentGW; gw++) {
+      if (captainLog[m.entry][gw]) continue;
+      const liveForGw = liveDataCache[gw]
+        || (liveDataCache[gw] = await fetchSoft(`${API}/event/${gw}/live/`, { elements: [] }, `live points GW${gw}`));
+      const liveByElementForGw = {};
+      (liveForGw.elements || []).forEach(e => {
+        liveByElementForGw[e.id] = { points: (e.stats || {}).total_points || 0, minutes: (e.stats || {}).minutes || 0 };
+      });
+      const pastPicks = await fetchSoft(`${API}/entry/${m.entry}/event/${gw}/picks/`, { picks: [] }, `picks GW${gw}`);
+      const cap = resolveCaptain(pastPicks.picks || [], liveByElementForGw, playerMap);
+      if (cap) captainLog[m.entry][gw] = cap;
+    }
+
     gwData.push({
       team: m.entry_name, manager: m.player_name, entry: m.entry,
       gwPts, gwHits, benchTotal, transfersTotal, chips: history.chips || [], total: m.total,
@@ -312,8 +359,23 @@ async function sync() {
   const leagueOwnership = Object.values(ownershipCount)
     .sort((a, b) => b.count - a.count || parseFloat(b.fpl_pct) - parseFloat(a.fpl_pct));
 
+  // "Captain of the Season" leaderboard — total points earned through each
+  // manager's captaincy picks across the season, precomputed from captainLog
+  // so the award doesn't need to re-derive it from the raw log every time.
+  const captainSeason = gwData
+    .map(m => {
+      const log = captainLog[m.entry] || {};
+      const gws = Object.keys(log).map(Number).sort((a, b) => a - b);
+      return {
+        manager: m.manager, team: m.team, entry: m.entry,
+        totalCaptainPoints: gws.reduce((a, g) => a + (log[g].points || 0), 0),
+        picks: gws.map(g => ({ gw: g, name: log[g].name, points: log[g].points })),
+      };
+    })
+    .sort((a, b) => b.totalCaptainPoints - a.totalCaptainPoints);
+
   const out = { MAX_GW: currentGW, standings, gwData, runInData, leagueOwnership, topFplTransfers, nextGW, nextDeadline,
-    priceRisers, priceFallers, dreamTeam, dreamTeamGW: currentGW || null,
+    priceRisers, priceFallers, dreamTeam, dreamTeamGW: currentGW || null, captainLog, captainSeason,
     generated_at: new Date().toISOString() };
   fs.writeFileSync(DATA_FILE, JSON.stringify(out, null, 2));
   console.log(`Done. fpl_data.json updated through GW${currentGW} (${managers.length} managers, ${gwData.length} with data).`);
@@ -323,4 +385,4 @@ if (require.main === module) {
   sync().catch(e => { console.error('SYNC FAILED:', e.message); process.exit(1); });
 }
 
-module.exports = { computeGwPts };
+module.exports = { computeGwPts, resolveCaptain };
