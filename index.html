@@ -934,19 +934,32 @@ function weeklySummaryFlow(){
   const scored = (API_DATA.gwData||[]).some(g=>(g.gwPts||[]).length>0);
   if(!scored){ toast('No scored gameweek yet — the weekly report unlocks after GW1','err'); return; }
   const L = API_DATA.MAX_GW;
-  const imgUrl = `/api/weekly-image?gw=${L}`;
+  const gwOpts = []; for(let g=L; g>=1; g--) gwOpts.push(`<option value="${g}">GW ${g}${g===L?' · current':''}</option>`);
   openTreasurer({ title:'Send Weekly Summary', sub:`GW${L} · infographic + email`,
     bodyHtml:`
-      <div style="margin-bottom:10px"><a href="${imgUrl}" target="_blank" rel="noopener" style="color:var(--amber);font-size:12px;text-decoration:none">↗ Open / download the infographic</a></div>
-      <div style="border:1px solid var(--border-bright);border-radius:8px;overflow:hidden;margin-bottom:10px;background:var(--bg)"><img src="${imgUrl}" alt="GW${L} infographic preview" style="width:100%;display:block" onerror="this.parentNode.style.display='none'"></div>
+      <div><label for="tm-gw">Gameweek</label><select class="sel" id="tm-gw">${gwOpts.join('')}</select></div>
+      <div style="margin-bottom:10px"><a id="tm-wk-link" href="#" target="_blank" rel="noopener" style="color:var(--amber);font-size:12px;text-decoration:none">↗ Open / download the infographic</a></div>
+      <div id="tm-wk-wrap" style="border:1px solid var(--border-bright);border-radius:8px;overflow:hidden;margin-bottom:10px;background:var(--bg)"><img id="tm-wk-img" alt="infographic preview" style="width:100%;display:block" onerror="this.parentNode.style.display='none'"></div>
       <div style="color:var(--dim);font-size:11px;letter-spacing:0;text-transform:none">Emails this report — infographic attached — to every manager with an address on file.</div>`,
     onSubmit: async (pass)=>{
+      const gw=Number($('#tm-gw').value);
+      if(!gw){ $('#tm-err').textContent='Valid GW required.'; return; }
       try {
-        const r=await postAction('/api/send-weekly-summary',{password:pass,gw:L});
+        const r=await postAction('/api/send-weekly-summary',{password:pass,gw});
         done(`✓ GW${r.gw} summary sent to ${r.sent}${r.skipped?` · ${r.skipped} skipped`:''}`);
       } catch(err){ onErr(err); }
     }
   });
+  const render=()=>{
+    const gw=Number($('#tm-gw').value)||L;
+    const imgUrl=`/api/weekly-image?gw=${gw}`;
+    $('#tm-wk-link').href=imgUrl;
+    $('#tm-wk-wrap').style.display='';
+    $('#tm-wk-img').src=imgUrl;
+    $('#tm-wk-img').alt=`GW${gw} infographic preview`;
+    $('#tm-sub').textContent=`GW${gw} · infographic + email`;
+  };
+  $('#tm-gw').onchange=render; render();
 }
 
 // LMP F5 — Override Bottom-3 Result
