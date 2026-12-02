@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:36:57.812Z",
+  "generated_at": "2026-12-02T05:51:35.376Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 12,
@@ -826,6 +826,24 @@
           "reversed_date": "2026-11-24T16:54:09.922Z",
           "added_by": "Themba",
           "added_date": "2026-11-24T16:51:37.625Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
+        },
+        {
+          "id": "f_4370096_1796190695670",
+          "gw": null,
+          "amount": 150,
+          "type": "adjustment",
+          "status": "confirmed",
+          "reason": "Still hasn't paid joining fee",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "Themba",
+          "added_date": "2026-12-02T05:51:35.376Z",
           "edited_by": null,
           "edited_date": null,
           "edit_history": []
