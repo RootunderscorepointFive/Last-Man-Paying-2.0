@@ -47,6 +47,12 @@
   .topbar .live::before { content: '●'; color: var(--red); margin-right: 6px; animation: pulse 1.2s ease-in-out infinite; }
   @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
 
+  /* Festive snowfall — December only, see the script that creates .snowflake */
+  .snowfall { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
+  .snowflake { position: absolute; top: -5vh; color: var(--text); opacity: 0.5; user-select: none; animation: snowfall linear infinite; }
+  @keyframes snowfall { to { transform: translateY(110vh) translateX(var(--drift, 0px)); } }
+  @media (prefers-reduced-motion: reduce) { .snowflake { animation: none; display: none; } }
+
   /* Ticker */
   .ticker { background: var(--bg-2); border-bottom: 1px solid var(--border); overflow: hidden; height: 32px; position: relative;
     -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
@@ -697,6 +703,25 @@ const saTime = new Intl.DateTimeFormat('en-GB', {
 });
 const tick = () => { $('#tb-clock').textContent = saTime.format(new Date()).replace(/^24:/, '00:'); };
 tick(); setInterval(tick, 1000);
+
+// ── festive snowfall — on every December automatically, nothing to toggle or
+// remember to remove come January ──
+(function(){
+  if (new Date().getMonth() !== 11) return; // 11 = December
+  const layer = document.createElement('div');
+  layer.className = 'snowfall'; layer.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(layer);
+  for (let i = 0; i < 40; i++) {
+    const f = document.createElement('div');
+    f.className = 'snowflake'; f.textContent = '❄';
+    f.style.left = (Math.random() * 100) + 'vw';
+    f.style.fontSize = (10 + Math.random() * 14) + 'px';
+    f.style.animationDuration = (10 + Math.random() * 12) + 's';
+    f.style.animationDelay = '-' + (Math.random() * 15) + 's';
+    f.style.setProperty('--drift', (Math.random() * 60 - 30) + 'px');
+    layer.appendChild(f);
+  }
+})();
 
 // ── TREASURER ACTIONS (top-level so buttons work regardless of data load) ──
 let MANAGERS = [];                       // populated when data.json loads
