@@ -49,7 +49,7 @@
 
   /* Festive snowfall — December only, see the script that creates .snowflake */
   .snowfall { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
-  .snowflake { position: absolute; top: -5vh; color: var(--text); opacity: 0.5; user-select: none; animation: snowfall linear infinite; }
+  .snowflake { position: absolute; top: -5vh; color: var(--text); opacity: 0.85; user-select: none; animation: snowfall linear infinite; }
   @keyframes snowfall { to { transform: translateY(110vh) translateX(var(--drift, 0px)); } }
   @media (prefers-reduced-motion: reduce) { .snowflake { animation: none; display: none; } }
 
@@ -317,6 +317,8 @@
   .rules-meta { padding:12px 0 2px; color:var(--dim); font-size:10px; letter-spacing:1.5px; text-transform:uppercase; }
   .offseason { background:rgba(var(--amber-rgb),0.09); border-bottom:1px solid #6a4a14; color:var(--amber); font-size:11px; letter-spacing:1px; padding:9px 16px; text-transform:uppercase; }
   .offseason strong { color:var(--text); font-weight:700; }
+  .xmas-banner { background:linear-gradient(90deg, rgba(var(--green-rgb),0.16), rgba(255,93,93,0.16)); border-bottom:1px solid var(--green-dim); color:var(--text); font-size:12px; letter-spacing:1px; padding:10px 16px; text-align:center; font-weight:600; }
+  .xmas-banner strong { color:var(--red); font-weight:700; }
 
   /* ── The Run In ── */
   .ri-shell { padding:0; overflow:hidden; }
@@ -457,6 +459,7 @@
 </nav>
 </header>
 <div id="offseason" class="offseason" hidden>● 2026/27 hasn't kicked off — registered teams are listed below; live scores &amp; fines begin rolling in after GW1. Head to <strong>The Run In</strong> for last season's story.</div>
+<div id="xmas-banner" class="xmas-banner" hidden>&#127876; Merry Christmas from Last Man Paying! <strong id="xmas-countdown"></strong></div>
 
 <main id="main">
   <section id="panel-standings" role="tabpanel" aria-labelledby="tab-standings" tabindex="0">
@@ -704,21 +707,36 @@ const saTime = new Intl.DateTimeFormat('en-GB', {
 const tick = () => { $('#tb-clock').textContent = saTime.format(new Date()).replace(/^24:/, '00:'); };
 tick(); setInterval(tick, 1000);
 
-// ── festive snowfall — on every December automatically, nothing to toggle or
-// remember to remove come January ──
+// ── festive December mode — banner + snowfall, on automatically, nothing to
+// toggle or remember to remove come January ──
 (function(){
   if (new Date().getMonth() !== 11) return; // 11 = December
+
+  // Countdown banner
+  const today = new Date();
+  const christmas = new Date(today.getFullYear(), 11, 25);
+  const oneDay = 86400000;
+  const daysLeft = Math.round((new Date(christmas.getFullYear(), christmas.getMonth(), christmas.getDate()) - new Date(today.getFullYear(), today.getMonth(), today.getDate())) / oneDay);
+  $('#xmas-countdown').textContent = daysLeft > 0 ? `${daysLeft} day${daysLeft === 1 ? '' : 's'} until Christmas!`
+    : daysLeft === 0 ? 'Christmas is today!' : 'Happy Holidays!';
+  $('#xmas-banner').hidden = false;
+
+  // Snowfall — bolder: more flakes, brighter, a festive red/green tint mixed in
+  // with plain white so it reads as decoration, not a UI color (green/red are
+  // meaningful elsewhere in the app — gains/losses — so most flakes stay neutral).
+  const FLAKE_COLORS = ['var(--text)', 'var(--text)', 'var(--text)', 'var(--green)', 'var(--red)'];
   const layer = document.createElement('div');
   layer.className = 'snowfall'; layer.setAttribute('aria-hidden', 'true');
   document.body.appendChild(layer);
-  for (let i = 0; i < 40; i++) {
+  for (let i = 0; i < 90; i++) {
     const f = document.createElement('div');
     f.className = 'snowflake'; f.textContent = '❄';
     f.style.left = (Math.random() * 100) + 'vw';
-    f.style.fontSize = (10 + Math.random() * 14) + 'px';
-    f.style.animationDuration = (10 + Math.random() * 12) + 's';
+    f.style.fontSize = (12 + Math.random() * 18) + 'px';
+    f.style.color = FLAKE_COLORS[Math.floor(Math.random() * FLAKE_COLORS.length)];
+    f.style.animationDuration = (7 + Math.random() * 10) + 's';
     f.style.animationDelay = '-' + (Math.random() * 15) + 's';
-    f.style.setProperty('--drift', (Math.random() * 60 - 30) + 'px');
+    f.style.setProperty('--drift', (Math.random() * 80 - 40) + 'px');
     layer.appendChild(f);
   }
 })();
