@@ -39,8 +39,13 @@
   /* Top status bar */
   .topbar { background: var(--panel); border-bottom: 1px solid var(--border); padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; gap:12px; flex-wrap:wrap; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
   /* masthead: primary lockup, clear space ≈ one cursor block (~12px) honoured via topbar padding + the SVG's own internal margin */
-  .topbar .brand { display: flex; align-items: center; line-height: 0; }
+  .topbar .brand { display: flex; align-items: center; line-height: 0; position: relative; }
   .topbar .brand .brand-logo { height: 52px; width: auto; display: block; }
+  .xmas-hat { position: absolute; top: -13px; left: -4px; width: 30px; height: auto; transform: rotate(-18deg); z-index: 2; }
+  .xmas-lights { display: flex; justify-content: space-evenly; align-items: center; padding: 3px 16px; background: var(--bg-2); border-bottom: 1px solid var(--border); }
+  .xmas-lights .bulb { width: 6px; height: 6px; border-radius: 50%; animation: twinkle 1.6s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100%{ opacity: 0.35; filter: brightness(0.8); } 50%{ opacity: 1; filter: brightness(1.5); } }
+  @media (prefers-reduced-motion: reduce){ .xmas-lights .bulb{ animation: none; opacity: 0.9; } }
   @media (max-width: 560px){ .topbar .brand .brand-logo { height: 44px; } }
   .topbar .right { display: flex; gap: 18px; color: var(--dim); flex-wrap:wrap; }
   .topbar .right strong { color: var(--text); margin-left: 6px; }
@@ -408,6 +413,11 @@
 <header class="app-header">
 <div class="topbar">
   <div class="brand">
+    <svg class="xmas-hat" id="xmas-hat" viewBox="0 0 100 80" aria-hidden="true" hidden>
+      <path d="M8,66 C6,30 30,8 62,10 C86,12 95,28 92,36 C78,30 58,34 44,46 C30,58 22,66 18,70 Z" fill="#E8453C"/>
+      <path d="M4,58 Q50,46 96,54 Q96,70 90,73 Q50,82 12,73 Q4,68 4,58 Z" fill="#F4F6F8"/>
+      <circle cx="90" cy="30" r="10" fill="#F4F6F8"/>
+    </svg>
     <svg class="brand-logo" viewBox="0 0 560 140" role="img" aria-label="LMP, Last Man Paying, Terminal">
       <style>
         .disp{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-weight:700;}
@@ -415,13 +425,13 @@
       </style>
       <!-- icon -->
       <g transform="translate(10,14) scale(0.933)">
-        <g stroke="#FFB224" stroke-width="4" fill="none">
+        <g id="xmas-logo-frame" stroke="#FFB224" stroke-width="4" fill="none">
           <path d="M2 16 V2 H16"/>
           <path d="M104 2 H118 V16"/>
           <path d="M118 104 V118 H104"/>
           <path d="M16 118 H2 V104"/>
         </g>
-        <polyline points="26,40 44,58 26,76" fill="none" stroke="#FFB224" stroke-width="8" stroke-linecap="square"/>
+        <polyline id="xmas-logo-arrow" points="26,40 44,58 26,76" fill="none" stroke="#FFB224" stroke-width="8" stroke-linecap="square"/>
         <rect x="54" y="34" width="16" height="20" fill="#3DDC97"/>
         <rect x="72" y="48" width="16" height="20" fill="#FFB224"/>
         <rect x="90" y="62" width="16" height="20" fill="#FF5D5D"/>
@@ -429,7 +439,7 @@
       <!-- wordmark -->
       <text x="158" y="76" class="disp" font-size="58" letter-spacing="4" fill="#D7DCE3">LMP</text>
       <!-- cursor block -->
-      <rect x="318" y="32" width="22" height="46" fill="#FFB224"/>
+      <rect id="xmas-logo-cursor" x="318" y="32" width="22" height="46" fill="#FFB224"/>
       <!-- subline -->
       <text x="160" y="112" class="sub" font-size="17" letter-spacing="5.5" fill="#6B7484">LAST MAN PAYING · TERMINAL</text>
     </svg>
@@ -443,6 +453,7 @@
     <span>SAST <strong id="tb-clock">--:--:--</strong></span>
   </div>
 </div>
+<div class="xmas-lights" id="xmas-lights" aria-hidden="true" hidden></div>
 
 <div class="ticker" aria-label="Latest gameweek scores ticker">
   <div class="ticker-track" id="ticker" aria-hidden="false"></div>
@@ -676,6 +687,17 @@ const firstName = n => (n||'').trim().split(/\s+/)[0] || n;
 // brand colour tokens — single source of truth is :root; read once for JS-drawn graphics
 const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const COL = { amber: cssVar('--amber'), green: cssVar('--green'), red: cssVar('--red'), blue: cssVar('--blue') };
+
+// ── December festive mode — one date check, shared by the banner, ticker,
+// snowfall, logo recolor and string lights below. No toggle, nothing to
+// remember to revert in January — it just comes back next December.
+const IS_XMAS = new Date().getMonth() === 11;
+const xmasCountdownText = () => {
+  const today = new Date();
+  const xmasDay = new Date(today.getFullYear(), 11, 25);
+  const days = Math.round((new Date(xmasDay.getFullYear(), xmasDay.getMonth(), xmasDay.getDate()) - new Date(today.getFullYear(), today.getMonth(), today.getDate())) / 86400000);
+  return days > 0 ? `${days} day${days === 1 ? '' : 's'} until Christmas!` : days === 0 ? 'Christmas is today!' : 'Happy Holidays!';
+};
 const epiHtml = (m) => m.epithet
   ? `<span class="epi" tabindex="0" role="note" aria-label="Epithet: ${m.epithet}. ${m.epithet_tagline||''}">${m.epithet}<span class="tip">${m.epithet_tagline||''}</span></span>`
   : '';
@@ -707,24 +729,50 @@ const saTime = new Intl.DateTimeFormat('en-GB', {
 const tick = () => { $('#tb-clock').textContent = saTime.format(new Date()).replace(/^24:/, '00:'); };
 tick(); setInterval(tick, 1000);
 
-// ── festive December mode — banner + snowfall, on automatically, nothing to
-// toggle or remember to remove come January ──
+// ── festive December mode — banner, snowfall, string lights, logo recolor,
+// on automatically, nothing to toggle or remember to remove come January ──
 (function(){
-  if (new Date().getMonth() !== 11) return; // 11 = December
+  if (!IS_XMAS) return;
+
+  // Full accent swap: --amber drives ~50 rules across the whole UI (tabs,
+  // borders, highlights, focus rings) — one variable change, not a redesign.
+  document.documentElement.style.setProperty('--amber', '#E8453C');
+  document.documentElement.style.setProperty('--amber-bright', '#ff8a7a');
+  document.documentElement.style.setProperty('--amber-rgb', '232,69,60');
 
   // Countdown banner
-  const today = new Date();
-  const christmas = new Date(today.getFullYear(), 11, 25);
-  const oneDay = 86400000;
-  const daysLeft = Math.round((new Date(christmas.getFullYear(), christmas.getMonth(), christmas.getDate()) - new Date(today.getFullYear(), today.getMonth(), today.getDate())) / oneDay);
-  $('#xmas-countdown').textContent = daysLeft > 0 ? `${daysLeft} day${daysLeft === 1 ? '' : 's'} until Christmas!`
-    : daysLeft === 0 ? 'Christmas is today!' : 'Happy Holidays!';
+  $('#xmas-countdown').textContent = xmasCountdownText();
   $('#xmas-banner').hidden = false;
+
+  // Logo: swap the amber frame/arrow/cursor to a festive red (the 3 small
+  // green/amber/red accent squares stay put — they're a separate motif, not
+  // the brand accent, and turning 2 of 3 red would read as a mistake).
+  const hat = document.getElementById('xmas-hat'); if (hat) hat.removeAttribute('hidden');
+  ['xmas-logo-frame', 'xmas-logo-arrow', 'xmas-logo-cursor'].forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (el.hasAttribute('stroke')) el.setAttribute('stroke', '#E8453C');
+    if (el.hasAttribute('fill') && el.getAttribute('fill') !== 'none') el.setAttribute('fill', '#E8453C');
+  });
+
+  // String lights along the nav
+  const lights = document.getElementById('xmas-lights');
+  if (lights) {
+    const BULB_COLORS = ['#E8453C', '#3DDC97', '#FFD866'];
+    for (let i = 0; i < 48; i++) {
+      const b = document.createElement('span');
+      b.className = 'bulb';
+      b.style.background = BULB_COLORS[i % BULB_COLORS.length];
+      b.style.animationDelay = '-' + (Math.random() * 1.6) + 's';
+      lights.appendChild(b);
+    }
+    lights.hidden = false;
+  }
 
   // Snowfall — bolder: more flakes, brighter, a festive red/green tint mixed in
   // with plain white so it reads as decoration, not a UI color (green/red are
   // meaningful elsewhere in the app — gains/losses — so most flakes stay neutral).
-  const FLAKE_COLORS = ['var(--text)', 'var(--text)', 'var(--text)', 'var(--green)', 'var(--red)'];
+  const FLAKE_COLORS = ['var(--text)', 'var(--text)', 'var(--text)', 'var(--green)', '#E8453C'];
   const layer = document.createElement('div');
   layer.className = 'snowfall'; layer.setAttribute('aria-hidden', 'true');
   document.body.appendChild(layer);
@@ -1255,7 +1303,8 @@ Promise.all([
     const arrow = d==null?'':d>=0?'▲ ':'▼ ';
     return `<span class="tick"><span class="sym">${sym(x.name)}</span><span class="val">${x.s}</span><span class="chg ${cls}">${d==null?'':arrow+Math.abs(d)}</span></span>`;
   }).join('');
-  $('#ticker').innerHTML = ticks + ticks; // duplicate for seamless loop
+  const xmasTick = IS_XMAS ? `<span class="tick"><span class="val">🎄 ${xmasCountdownText()}</span></span>` : '';
+  $('#ticker').innerHTML = ticks + xmasTick + ticks + xmasTick; // duplicate for seamless loop
 
   // bottom-3 (unique-threshold rule)
   const uniq = [...new Set(scores.map(x=>x.s))].sort((a,b)=>a-b);
