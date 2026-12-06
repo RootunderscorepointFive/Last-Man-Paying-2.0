@@ -4,7 +4,7 @@
     {
       "manager": "Nhlakanipho Ntombela",
       "team": "iam_ntombela",
-      "pts": 918,
+      "pts": 916,
       "bottomApps": 0
     },
     {
@@ -22,7 +22,7 @@
     {
       "manager": "Msizi Bhengu",
       "team": "Invincible United",
-      "pts": 830,
+      "pts": 828,
       "bottomApps": 0
     },
     {
@@ -34,7 +34,7 @@
     {
       "manager": "Thato Choshi",
       "team": "Taydo FC",
-      "pts": 809,
+      "pts": 811,
       "bottomApps": 0
     },
     {
@@ -46,25 +46,25 @@
     {
       "manager": "Mbuyi Katumba",
       "team": "Finding Mbeumo",
-      "pts": 794,
+      "pts": 798,
       "bottomApps": 0
     },
     {
       "manager": "Kudzai Kupeta",
       "team": "Champions FC",
-      "pts": 783,
+      "pts": 787,
       "bottomApps": 0
     },
     {
       "manager": "Thembalethu Miya",
       "team": "Root_.5 FC",
-      "pts": 779,
+      "pts": 785,
       "bottomApps": 0
     },
     {
       "manager": "Luthando Ngidi",
       "team": "Cops and Rogers",
-      "pts": 778,
+      "pts": 777,
       "bottomApps": 0
     },
     {
@@ -76,43 +76,43 @@
     {
       "manager": "Mhlengi Kunene",
       "team": "Hidden Hills",
-      "pts": 770,
+      "pts": 772,
       "bottomApps": 0
     },
     {
       "manager": "Kwazi Mthembu",
       "team": "Brothers xGaramazov",
-      "pts": 761,
+      "pts": 763,
       "bottomApps": 0
     },
     {
       "manager": "Learnmore Ntshangase",
       "team": "Cash n Carry.ck",
-      "pts": 747,
+      "pts": 745,
       "bottomApps": 0
     },
     {
       "manager": "Siyanda Ndaba",
       "team": "Amad-ness",
-      "pts": 747,
+      "pts": 745,
       "bottomApps": 0
     },
     {
       "manager": "Zazi Zuma",
       "team": "Mpendles Finest",
-      "pts": 726,
+      "pts": 733,
       "bottomApps": 0
     },
     {
       "manager": "Sthe Coqueto",
       "team": "Coqueto202",
-      "pts": 723,
+      "pts": 726,
       "bottomApps": 0
     },
     {
       "manager": "Lethu Mkhwanazi",
       "team": "You Know Fernandes",
-      "pts": 712,
+      "pts": 710,
       "bottomApps": 0
     }
   ],
@@ -135,7 +135,7 @@
         26,
         63,
         54,
-        56
+        54
       ],
       "gwHits": [
         0,
@@ -172,7 +172,7 @@
           "event": 7
         }
       ],
-      "total": 918,
+      "total": 916,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -185,7 +185,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -221,10 +221,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -238,7 +238,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -329,7 +329,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -365,7 +365,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -401,7 +401,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.7",
+          "ownership": "13.9",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -473,7 +473,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -509,7 +509,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -545,7 +545,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -617,7 +617,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -655,8 +655,8 @@
           "cost": 53,
           "ownership": "24.1",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 90,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -689,7 +689,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "5.0",
+          "ownership": "5.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -964,7 +964,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -1000,7 +1000,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 116,
-          "ownership": "20.0",
+          "ownership": "20.2",
           "priceChange": 0,
           "live_pts": 16,
           "minutes": 90,
@@ -1036,7 +1036,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -1072,7 +1072,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.7",
+          "ownership": "13.9",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -1108,7 +1108,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -1144,7 +1144,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -1180,7 +1180,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -1384,7 +1384,7 @@
         13,
         11,
         10,
-        2
+        1
       ]
     },
     {
@@ -1640,7 +1640,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -1676,7 +1676,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 77,
-          "ownership": "13.4",
+          "ownership": "13.3",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -1712,7 +1712,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -1748,7 +1748,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -1784,7 +1784,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -1820,7 +1820,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -1892,7 +1892,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -2024,7 +2024,7 @@
         9,
         4,
         4,
-        14
+        16
       ]
     },
     {
@@ -2045,7 +2045,7 @@
         26,
         41,
         46,
-        68
+        66
       ],
       "gwHits": [
         0,
@@ -2082,7 +2082,7 @@
           "event": 9
         }
       ],
-      "total": 830,
+      "total": 828,
       "currentCaptain": "Calvert-Lewin",
       "activeChip": null,
       "currentPicks": [
@@ -2095,7 +2095,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -2131,10 +2131,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -2148,7 +2148,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -2311,7 +2311,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -2347,7 +2347,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -2383,7 +2383,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -2419,7 +2419,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -2455,7 +2455,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -2527,7 +2527,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 76,
-          "ownership": "21.9",
+          "ownership": "21.7",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 13,
@@ -2659,7 +2659,7 @@
         18,
         17,
         15,
-        1
+        2
       ]
     },
     {
@@ -2869,7 +2869,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -2905,7 +2905,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -3013,7 +3013,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -3049,7 +3049,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -3085,7 +3085,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -3157,10 +3157,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -3174,7 +3174,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -3310,7 +3310,7 @@
         31,
         52,
         49,
-        44
+        46
       ],
       "gwHits": [
         0,
@@ -3337,7 +3337,7 @@
           "event": 13
         }
       ],
-      "total": 809,
+      "total": 811,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -3350,7 +3350,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -3388,8 +3388,8 @@
           "cost": 48,
           "ownership": "21.9",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -3408,7 +3408,7 @@
             "ownGoals": 0,
             "penSaved": 0,
             "penMissed": 0,
-            "yellow": 0,
+            "yellow": 1,
             "red": 0,
             "saves": 0
           }
@@ -3422,7 +3422,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 55,
-          "ownership": "17.9",
+          "ownership": "17.8",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 24,
@@ -3494,7 +3494,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -3530,7 +3530,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 95,
-          "ownership": "18.1",
+          "ownership": "18.0",
           "priceChange": -1,
           "live_pts": 5,
           "minutes": 82,
@@ -3566,7 +3566,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -3602,7 +3602,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 76,
-          "ownership": "21.9",
+          "ownership": "21.7",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 13,
@@ -3674,7 +3674,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -3710,7 +3710,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -3748,8 +3748,8 @@
           "cost": 45,
           "ownership": "17.4",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -3770,7 +3770,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -3782,7 +3782,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -3818,10 +3818,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -3835,7 +3835,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -3914,7 +3914,7 @@
         14,
         6,
         11,
-        9
+        8
       ]
     },
     {
@@ -3977,8 +3977,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -3999,7 +3999,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -4011,7 +4011,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 54,
-          "ownership": "11.8",
+          "ownership": "11.9",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -4083,10 +4083,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -4100,7 +4100,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -4155,7 +4155,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -4227,7 +4227,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -4263,7 +4263,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -4299,7 +4299,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 68,
-          "ownership": "32.1",
+          "ownership": "31.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -4335,7 +4335,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -4407,10 +4407,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 66,
-          "ownership": "15.0",
+          "ownership": "14.9",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 61,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -4560,7 +4560,7 @@
         38,
         51,
         35,
-        38
+        42
       ],
       "gwHits": [
         0,
@@ -4587,7 +4587,7 @@
           "event": 9
         }
       ],
-      "total": 794,
+      "total": 798,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -4602,8 +4602,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -4624,7 +4624,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -4674,8 +4674,8 @@
           "cost": 48,
           "ownership": "21.9",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -4694,7 +4694,7 @@
             "ownGoals": 0,
             "penSaved": 0,
             "penMissed": 0,
-            "yellow": 0,
+            "yellow": 1,
             "red": 0,
             "saves": 0
           }
@@ -4744,7 +4744,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -4852,7 +4852,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -4888,7 +4888,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -4924,7 +4924,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 95,
-          "ownership": "29.2",
+          "ownership": "29.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 63,
@@ -4960,7 +4960,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -5032,7 +5032,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -5070,8 +5070,8 @@
           "cost": 53,
           "ownership": "24.1",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 90,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -5164,7 +5164,7 @@
         5,
         9,
         19,
-        15
+        13
       ]
     },
     {
@@ -5185,7 +5185,7 @@
         25,
         45,
         49,
-        34
+        38
       ],
       "gwHits": [
         0,
@@ -5212,7 +5212,7 @@
           "event": 3
         }
       ],
-      "total": 783,
+      "total": 787,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -5227,8 +5227,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -5249,7 +5249,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -5299,8 +5299,8 @@
           "cost": 48,
           "ownership": "21.9",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -5319,7 +5319,7 @@
             "ownGoals": 0,
             "penSaved": 0,
             "penMissed": 0,
-            "yellow": 0,
+            "yellow": 1,
             "red": 0,
             "saves": 0
           }
@@ -5369,7 +5369,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.7",
+          "ownership": "13.9",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -5405,7 +5405,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -5477,7 +5477,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -5513,7 +5513,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 95,
-          "ownership": "29.2",
+          "ownership": "29.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 63,
@@ -5549,7 +5549,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -5585,7 +5585,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -5657,10 +5657,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -5674,7 +5674,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -5729,7 +5729,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 42,
-          "ownership": "11.7",
+          "ownership": "11.8",
           "priceChange": 0,
           "live_pts": 8,
           "minutes": 90,
@@ -5789,7 +5789,7 @@
         19,
         13,
         12,
-        18
+        17
       ]
     },
     {
@@ -5810,7 +5810,7 @@
         34,
         45,
         48,
-        40
+        46
       ],
       "gwHits": [
         0,
@@ -5831,7 +5831,7 @@
       "benchTotal": 48,
       "transfersTotal": 12,
       "chips": [],
-      "total": 779,
+      "total": 785,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -5846,8 +5846,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -5868,7 +5868,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -5916,10 +5916,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -5933,7 +5933,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -5952,10 +5952,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 82,
-          "ownership": "28.0",
+          "ownership": "28.2",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 10,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -5967,9 +5967,9 @@
             "is_home": false
           },
           "stats": {
-            "goals": 0,
+            "goals": 1,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 2,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -6024,7 +6024,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -6060,7 +6060,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -6096,7 +6096,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -6132,7 +6132,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -6168,7 +6168,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 68,
-          "ownership": "32.1",
+          "ownership": "31.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -6204,7 +6204,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -6408,7 +6408,7 @@
         11,
         14,
         13,
-        12
+        9
       ]
     },
     {
@@ -6429,7 +6429,7 @@
         28,
         44,
         52,
-        55
+        54
       ],
       "gwHits": [
         0,
@@ -6466,7 +6466,7 @@
           "event": 9
         }
       ],
-      "total": 778,
+      "total": 777,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -6479,7 +6479,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -6515,10 +6515,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -6532,7 +6532,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -6553,8 +6553,8 @@
           "cost": 53,
           "ownership": "24.1",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -6659,7 +6659,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -6695,7 +6695,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -6767,7 +6767,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -6803,7 +6803,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -6839,7 +6839,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -6877,8 +6877,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -6899,7 +6899,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -6911,7 +6911,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.7",
+          "ownership": "13.9",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -6949,8 +6949,8 @@
           "cost": 48,
           "ownership": "21.9",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -6969,7 +6969,7 @@
             "ownGoals": 0,
             "penSaved": 0,
             "penMissed": 0,
-            "yellow": 0,
+            "yellow": 1,
             "red": 0,
             "saves": 0
           }
@@ -7043,7 +7043,7 @@
         15,
         16,
         7,
-        7
+        6
       ]
     },
     {
@@ -7145,7 +7145,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 55,
-          "ownership": "17.9",
+          "ownership": "17.8",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 24,
@@ -7289,7 +7289,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -7325,7 +7325,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -7361,7 +7361,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -7397,7 +7397,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -7433,7 +7433,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "32.1",
+          "ownership": "31.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -7469,7 +7469,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -7673,7 +7673,7 @@
         1,
         8,
         5,
-        17
+        19
       ]
     },
     {
@@ -7694,7 +7694,7 @@
         38,
         45,
         70,
-        34
+        36
       ],
       "gwHits": [
         0,
@@ -7731,7 +7731,7 @@
           "event": 13
         }
       ],
-      "total": 770,
+      "total": 772,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -7746,8 +7746,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -7768,7 +7768,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -7888,7 +7888,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -7924,7 +7924,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -7960,7 +7960,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -8032,7 +8032,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "32.1",
+          "ownership": "31.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -8068,7 +8068,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -8104,7 +8104,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -8176,7 +8176,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -8212,7 +8212,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "5.0",
+          "ownership": "5.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -8308,7 +8308,7 @@
         6,
         15,
         2,
-        19
+        18
       ]
     },
     {
@@ -8329,7 +8329,7 @@
         36,
         40,
         51,
-        40
+        42
       ],
       "gwHits": [
         0,
@@ -8371,7 +8371,7 @@
           "event": 11
         }
       ],
-      "total": 761,
+      "total": 763,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -8386,8 +8386,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -8408,7 +8408,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -8420,7 +8420,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 42,
-          "ownership": "11.7",
+          "ownership": "11.8",
           "priceChange": 0,
           "live_pts": 8,
           "minutes": 90,
@@ -8528,7 +8528,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -8564,7 +8564,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -8672,7 +8672,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 69,
-          "ownership": "17.6",
+          "ownership": "17.7",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -8708,7 +8708,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -8744,7 +8744,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -8888,7 +8888,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "5.0",
+          "ownership": "5.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -8948,7 +8948,7 @@
         7,
         18,
         9,
-        13
+        14
       ]
     },
     {
@@ -8969,7 +8969,7 @@
         35,
         62,
         62,
-        47
+        45
       ],
       "gwHits": [
         0,
@@ -8996,7 +8996,7 @@
           "event": 7
         }
       ],
-      "total": 747,
+      "total": 745,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -9009,7 +9009,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -9117,10 +9117,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -9134,7 +9134,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -9153,7 +9153,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -9189,7 +9189,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -9225,7 +9225,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -9297,7 +9297,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.7",
+          "ownership": "13.9",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -9333,7 +9333,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -9369,7 +9369,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "32.1",
+          "ownership": "31.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -9477,7 +9477,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 40,
-          "ownership": "5.7",
+          "ownership": "5.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 90,
@@ -9573,7 +9573,7 @@
         10,
         2,
         3,
-        8
+        10
       ]
     },
     {
@@ -9594,7 +9594,7 @@
         27,
         47,
         71,
-        56
+        54
       ],
       "gwHits": [
         0,
@@ -9626,7 +9626,7 @@
           "event": 11
         }
       ],
-      "total": 747,
+      "total": 745,
       "currentCaptain": "Calvert-Lewin",
       "activeChip": null,
       "currentPicks": [
@@ -9747,10 +9747,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -9764,7 +9764,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -9819,7 +9819,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -9855,7 +9855,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -9891,7 +9891,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -9927,7 +9927,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -9963,7 +9963,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -9999,7 +9999,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "23.7",
+          "ownership": "23.9",
           "priceChange": 0,
           "live_pts": 13,
           "minutes": 90,
@@ -10035,7 +10035,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -10203,7 +10203,7 @@
         16,
         12,
         1,
-        6
+        7
       ]
     },
     {
@@ -10224,7 +10224,7 @@
         36,
         37,
         52,
-        36
+        43
       ],
       "gwHits": [
         0,
@@ -10266,7 +10266,7 @@
           "event": 14
         }
       ],
-      "total": 726,
+      "total": 733,
       "currentCaptain": "Haaland",
       "activeChip": "freehit",
       "currentPicks": [
@@ -10459,10 +10459,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 74,
-          "ownership": "11.7",
+          "ownership": "11.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 7,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -10475,8 +10475,8 @@
           },
           "stats": {
             "goals": 0,
-            "assists": 0,
-            "bonus": 0,
+            "assists": 1,
+            "bonus": 2,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -10495,10 +10495,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 66,
-          "ownership": "15.0",
+          "ownership": "14.9",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 61,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -10567,7 +10567,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 72,
-          "ownership": "33.9",
+          "ownership": "33.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 59,
@@ -10603,7 +10603,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -10639,7 +10639,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 95,
-          "ownership": "29.2",
+          "ownership": "29.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 63,
@@ -10843,7 +10843,7 @@
         8,
         19,
         8,
-        16
+        12
       ]
     },
     {
@@ -10864,7 +10864,7 @@
         39,
         49,
         47,
-        41
+        44
       ],
       "gwHits": [
         0,
@@ -10896,7 +10896,7 @@
           "event": 5
         }
       ],
-      "total": 723,
+      "total": 726,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -10911,8 +10911,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -10933,7 +10933,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -11019,8 +11019,8 @@
           "cost": 53,
           "ownership": "24.1",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 90,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -11053,7 +11053,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -11089,7 +11089,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "20.7",
+          "ownership": "21.0",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -11161,7 +11161,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -11197,7 +11197,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "10.9",
+          "ownership": "11.0",
           "priceChange": 0,
           "live_pts": 8,
           "minutes": 90,
@@ -11233,7 +11233,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 95,
-          "ownership": "29.2",
+          "ownership": "29.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 63,
@@ -11269,7 +11269,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -11305,7 +11305,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.5",
+          "ownership": "26.6",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -11377,7 +11377,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 42,
-          "ownership": "11.7",
+          "ownership": "11.8",
           "priceChange": 0,
           "live_pts": 8,
           "minutes": 90,
@@ -11494,7 +11494,7 @@
         34,
         53,
         41,
-        42
+        40
       ],
       "gwHits": [
         0,
@@ -11521,7 +11521,7 @@
           "event": 5
         }
       ],
-      "total": 712,
+      "total": 710,
       "currentCaptain": "Haaland",
       "activeChip": null,
       "currentPicks": [
@@ -11570,7 +11570,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 42,
-          "ownership": "11.7",
+          "ownership": "11.8",
           "priceChange": 0,
           "live_pts": 8,
           "minutes": 90,
@@ -11642,10 +11642,10 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.3",
+          "ownership": "42.1",
           "priceChange": 0,
-          "live_pts": 4,
-          "minutes": 23,
+          "live_pts": 2,
+          "minutes": 60,
           "started": true,
           "is_effective_captain": false,
           "effective_multiplier": 1,
@@ -11659,7 +11659,7 @@
           "stats": {
             "goals": 0,
             "assists": 0,
-            "bonus": 3,
+            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -11678,7 +11678,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "44.2",
+          "ownership": "43.9",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -11714,7 +11714,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 79,
-          "ownership": "32.7",
+          "ownership": "33.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 82,
@@ -11750,7 +11750,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.3",
+          "ownership": "38.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -11822,7 +11822,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 95,
-          "ownership": "29.2",
+          "ownership": "29.1",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 63,
@@ -11858,7 +11858,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 157,
-          "ownership": "76.9",
+          "ownership": "77.0",
           "priceChange": 0,
           "live_pts": 6,
           "minutes": 90,
@@ -11894,7 +11894,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "32.1",
+          "ownership": "31.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -11932,8 +11932,8 @@
           "cost": 62,
           "ownership": "42.8",
           "priceChange": 0,
-          "live_pts": 1,
-          "minutes": 23,
+          "live_pts": 3,
+          "minutes": 90,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
@@ -11954,7 +11954,7 @@
             "penMissed": 0,
             "yellow": 0,
             "red": 0,
-            "saves": 1
+            "saves": 3
           }
         },
         {
@@ -12098,7 +12098,7 @@
         12,
         5,
         18,
-        10
+        15
       ]
     }
   ],
@@ -12529,7 +12529,7 @@
       "code": 223094,
       "position": 4,
       "cost": 157,
-      "fpl_pct": "76.9",
+      "fpl_pct": "77.0",
       "count": 19
     },
     {
@@ -12538,7 +12538,7 @@
       "code": 201658,
       "position": 3,
       "cost": 70,
-      "fpl_pct": "38.3",
+      "fpl_pct": "38.2",
       "count": 17
     },
     {
@@ -12565,7 +12565,7 @@
       "code": 517052,
       "position": 4,
       "cost": 72,
-      "fpl_pct": "33.9",
+      "fpl_pct": "33.6",
       "count": 15
     },
     {
@@ -12574,7 +12574,7 @@
       "code": 494595,
       "position": 3,
       "cost": 79,
-      "fpl_pct": "32.7",
+      "fpl_pct": "33.0",
       "count": 13
     },
     {
@@ -12583,7 +12583,7 @@
       "code": 466075,
       "position": 2,
       "cost": 57,
-      "fpl_pct": "42.3",
+      "fpl_pct": "42.1",
       "count": 11
     },
     {
@@ -12592,7 +12592,7 @@
       "code": 244850,
       "position": 3,
       "cost": 80,
-      "fpl_pct": "44.2",
+      "fpl_pct": "43.9",
       "count": 10
     },
     {
@@ -12610,7 +12610,7 @@
       "code": 177815,
       "position": 4,
       "cost": 62,
-      "fpl_pct": "23.7",
+      "fpl_pct": "23.9",
       "count": 9
     },
     {
@@ -12628,7 +12628,7 @@
       "code": 489639,
       "position": 1,
       "cost": 48,
-      "fpl_pct": "26.5",
+      "fpl_pct": "26.6",
       "count": 7
     },
     {
@@ -12637,7 +12637,7 @@
       "code": 201666,
       "position": 3,
       "cost": 64,
-      "fpl_pct": "20.7",
+      "fpl_pct": "21.0",
       "count": 7
     },
     {
@@ -12646,7 +12646,7 @@
       "code": 444102,
       "position": 4,
       "cost": 68,
-      "fpl_pct": "32.1",
+      "fpl_pct": "31.9",
       "count": 6
     },
     {
@@ -12664,7 +12664,7 @@
       "code": 219168,
       "position": 4,
       "cost": 95,
-      "fpl_pct": "29.2",
+      "fpl_pct": "29.1",
       "count": 5
     },
     {
@@ -12673,7 +12673,7 @@
       "code": 222531,
       "position": 3,
       "cost": 79,
-      "fpl_pct": "13.7",
+      "fpl_pct": "13.9",
       "count": 5
     },
     {
@@ -12718,7 +12718,7 @@
       "code": 146426,
       "position": 2,
       "cost": 42,
-      "fpl_pct": "11.7",
+      "fpl_pct": "11.8",
       "count": 4
     },
     {
@@ -12790,7 +12790,7 @@
       "code": 191866,
       "position": 2,
       "cost": 46,
-      "fpl_pct": "5.0",
+      "fpl_pct": "5.1",
       "count": 3
     },
     {
@@ -12799,7 +12799,7 @@
       "code": 466052,
       "position": 3,
       "cost": 76,
-      "fpl_pct": "21.9",
+      "fpl_pct": "21.7",
       "count": 2
     },
     {
@@ -12808,7 +12808,7 @@
       "code": 477424,
       "position": 2,
       "cost": 55,
-      "fpl_pct": "17.9",
+      "fpl_pct": "17.8",
       "count": 2
     },
     {
@@ -12817,7 +12817,7 @@
       "code": 184029,
       "position": 3,
       "cost": 66,
-      "fpl_pct": "15.0",
+      "fpl_pct": "14.9",
       "count": 2
     },
     {
@@ -12889,7 +12889,7 @@
       "code": 226597,
       "position": 2,
       "cost": 82,
-      "fpl_pct": "28.0",
+      "fpl_pct": "28.2",
       "count": 1
     },
     {
@@ -12898,7 +12898,7 @@
       "code": 141746,
       "position": 3,
       "cost": 116,
-      "fpl_pct": "20.0",
+      "fpl_pct": "20.2",
       "count": 1
     },
     {
@@ -12907,7 +12907,7 @@
       "code": 244851,
       "position": 3,
       "cost": 95,
-      "fpl_pct": "18.1",
+      "fpl_pct": "18.0",
       "count": 1
     },
     {
@@ -12916,7 +12916,7 @@
       "code": 424876,
       "position": 3,
       "cost": 69,
-      "fpl_pct": "17.6",
+      "fpl_pct": "17.7",
       "count": 1
     },
     {
@@ -12934,7 +12934,7 @@
       "code": 446008,
       "position": 3,
       "cost": 77,
-      "fpl_pct": "13.4",
+      "fpl_pct": "13.3",
       "count": 1
     },
     {
@@ -12943,7 +12943,7 @@
       "code": 610799,
       "position": 2,
       "cost": 54,
-      "fpl_pct": "11.8",
+      "fpl_pct": "11.9",
       "count": 1
     },
     {
@@ -12952,7 +12952,7 @@
       "code": 204480,
       "position": 3,
       "cost": 74,
-      "fpl_pct": "11.7",
+      "fpl_pct": "11.8",
       "count": 1
     },
     {
@@ -12970,7 +12970,7 @@
       "code": 586309,
       "position": 4,
       "cost": 57,
-      "fpl_pct": "10.9",
+      "fpl_pct": "11.0",
       "count": 1
     },
     {
@@ -12997,7 +12997,7 @@
       "code": 455084,
       "position": 2,
       "cost": 40,
-      "fpl_pct": "5.7",
+      "fpl_pct": "5.6",
       "count": 1
     },
     {
@@ -13260,9 +13260,9 @@
       "code": 201666,
       "position": 3,
       "now_cost": 64,
-      "transfers_in": 116719,
-      "transfers_out": 1926,
-      "selected_by_percent": "20.7"
+      "transfers_in": 146576,
+      "transfers_out": 3804,
+      "selected_by_percent": "21.0"
     },
     {
       "id": 346,
@@ -13270,9 +13270,9 @@
       "code": 177815,
       "position": 4,
       "now_cost": 62,
-      "transfers_in": 113894,
-      "transfers_out": 7171,
-      "selected_by_percent": "23.7"
+      "transfers_in": 144088,
+      "transfers_out": 9634,
+      "selected_by_percent": "23.9"
     },
     {
       "id": 366,
@@ -13280,9 +13280,9 @@
       "code": 494595,
       "position": 3,
       "now_cost": 79,
-      "transfers_in": 96628,
-      "transfers_out": 9878,
-      "selected_by_percent": "32.7"
+      "transfers_in": 127989,
+      "transfers_out": 12744,
+      "selected_by_percent": "33.0"
     },
     {
       "id": 426,
@@ -13290,9 +13290,9 @@
       "code": 141746,
       "position": 3,
       "now_cost": 116,
-      "transfers_in": 53621,
-      "transfers_out": 5249,
-      "selected_by_percent": "20.0"
+      "transfers_in": 71158,
+      "transfers_out": 6222,
+      "selected_by_percent": "20.2"
     },
     {
       "id": 428,
@@ -13300,9 +13300,9 @@
       "code": 430871,
       "position": 3,
       "now_cost": 77,
-      "transfers_in": 49319,
-      "transfers_out": 2158,
-      "selected_by_percent": "5.4"
+      "transfers_in": 66647,
+      "transfers_out": 2634,
+      "selected_by_percent": "5.6"
     },
     {
       "id": 480,
@@ -13310,9 +13310,9 @@
       "code": 222531,
       "position": 3,
       "now_cost": 79,
-      "transfers_in": 49252,
-      "transfers_out": 5883,
-      "selected_by_percent": "13.7"
+      "transfers_in": 64725,
+      "transfers_out": 8183,
+      "selected_by_percent": "13.9"
     },
     {
       "id": 504,
@@ -13320,9 +13320,9 @@
       "code": 610799,
       "position": 2,
       "now_cost": 54,
-      "transfers_in": 31432,
-      "transfers_out": 2430,
-      "selected_by_percent": "11.8"
+      "transfers_in": 44565,
+      "transfers_out": 3193,
+      "selected_by_percent": "11.9"
     },
     {
       "id": 411,
@@ -13330,9 +13330,9 @@
       "code": 223094,
       "position": 4,
       "now_cost": 157,
-      "transfers_in": 29953,
-      "transfers_out": 4552,
-      "selected_by_percent": "76.9"
+      "transfers_in": 37858,
+      "transfers_out": 6239,
+      "selected_by_percent": "77.0"
     },
     {
       "id": 223,
@@ -13340,9 +13340,9 @@
       "code": 231747,
       "position": 4,
       "now_cost": 63,
-      "transfers_in": 29579,
-      "transfers_out": 684,
-      "selected_by_percent": "1.4"
+      "transfers_in": 37034,
+      "transfers_out": 875,
+      "selected_by_percent": "1.5"
     },
     {
       "id": 79,
@@ -13350,9 +13350,9 @@
       "code": 444102,
       "position": 4,
       "now_cost": 68,
-      "transfers_in": 27776,
-      "transfers_out": 47425,
-      "selected_by_percent": "32.1"
+      "transfers_in": 35345,
+      "transfers_out": 64900,
+      "selected_by_percent": "31.9"
     },
     {
       "id": 183,
@@ -13360,8 +13360,8 @@
       "code": 480457,
       "position": 3,
       "now_cost": 51,
-      "transfers_in": 24214,
-      "transfers_out": 2591,
+      "transfers_in": 33225,
+      "transfers_out": 3275,
       "selected_by_percent": "3.6"
     },
     {
@@ -13370,59 +13370,9 @@
       "code": 489639,
       "position": 1,
       "now_cost": 48,
-      "transfers_in": 22763,
-      "transfers_out": 2301,
-      "selected_by_percent": "26.5"
-    },
-    {
-      "id": 115,
-      "name": "De Cuyper",
-      "code": 465730,
-      "position": 2,
-      "now_cost": 57,
-      "transfers_in": 22441,
-      "transfers_out": 4276,
-      "selected_by_percent": "52.2"
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
-      "code": 522047,
-      "position": 2,
-      "now_cost": 53,
-      "transfers_in": 21190,
-      "transfers_out": 4628,
-      "selected_by_percent": "11.7"
-    },
-    {
-      "id": 379,
-      "name": "Isak",
-      "code": 219168,
-      "position": 4,
-      "now_cost": 95,
-      "transfers_in": 20973,
-      "transfers_out": 55362,
-      "selected_by_percent": "29.2"
-    },
-    {
-      "id": 368,
-      "name": "Szoboszlai",
-      "code": 424876,
-      "position": 3,
-      "now_cost": 69,
-      "transfers_in": 20846,
-      "transfers_out": 9825,
-      "selected_by_percent": "17.6"
-    },
-    {
-      "id": 170,
-      "name": "Emegha",
-      "code": 503037,
-      "position": 4,
-      "now_cost": 49,
-      "transfers_in": 19728,
-      "transfers_out": 2811,
-      "selected_by_percent": "1.1"
+      "transfers_in": 32271,
+      "transfers_out": 2997,
+      "selected_by_percent": "26.6"
     },
     {
       "id": 249,
@@ -13430,29 +13380,79 @@
       "code": 586309,
       "position": 4,
       "now_cost": 57,
-      "transfers_in": 18356,
-      "transfers_out": 14747,
-      "selected_by_percent": "10.9"
+      "transfers_in": 32047,
+      "transfers_out": 17009,
+      "selected_by_percent": "11.0"
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "code": 201658,
-      "position": 3,
-      "now_cost": 70,
-      "transfers_in": 18189,
-      "transfers_out": 41383,
-      "selected_by_percent": "38.3"
+      "id": 4,
+      "name": "Gabriel",
+      "code": 226597,
+      "position": 2,
+      "now_cost": 82,
+      "transfers_in": 31644,
+      "transfers_out": 10659,
+      "selected_by_percent": "28.2"
     },
     {
-      "id": 295,
-      "name": "McBurnie",
-      "code": 169432,
+      "id": 115,
+      "name": "De Cuyper",
+      "code": 465730,
+      "position": 2,
+      "now_cost": 57,
+      "transfers_in": 30327,
+      "transfers_out": 6067,
+      "selected_by_percent": "52.2"
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "code": 219168,
       "position": 4,
-      "now_cost": 56,
-      "transfers_in": 18024,
-      "transfers_out": 6597,
-      "selected_by_percent": "3.0"
+      "now_cost": 95,
+      "transfers_in": 27502,
+      "transfers_out": 71011,
+      "selected_by_percent": "29.1"
+    },
+    {
+      "id": 368,
+      "name": "Szoboszlai",
+      "code": 424876,
+      "position": 3,
+      "now_cost": 69,
+      "transfers_in": 27489,
+      "transfers_out": 13318,
+      "selected_by_percent": "17.7"
+    },
+    {
+      "id": 106,
+      "name": "Thiago",
+      "code": 502500,
+      "position": 4,
+      "now_cost": 77,
+      "transfers_in": 25873,
+      "transfers_out": 2237,
+      "selected_by_percent": "6.1"
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "code": 522047,
+      "position": 2,
+      "now_cost": 53,
+      "transfers_in": 24939,
+      "transfers_out": 6684,
+      "selected_by_percent": "11.7"
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "code": 191866,
+      "position": 2,
+      "now_cost": 46,
+      "transfers_in": 24407,
+      "transfers_out": 2602,
+      "selected_by_percent": "5.1"
     }
   ],
   "nextGW": 15,
@@ -13486,7 +13486,7 @@
       "team": "LIV",
       "now_cost": 69,
       "change": 1,
-      "selected_by_percent": "17.6"
+      "selected_by_percent": "17.7"
     },
     {
       "id": 449,
@@ -13506,7 +13506,7 @@
       "team": "NEW",
       "now_cost": 64,
       "change": 1,
-      "selected_by_percent": "20.7"
+      "selected_by_percent": "21.0"
     }
   ],
   "priceFallers": [
@@ -13548,7 +13548,7 @@
       "team": "CHE",
       "now_cost": 80,
       "change": -1,
-      "selected_by_percent": "44.2"
+      "selected_by_percent": "43.9"
     },
     {
       "id": 154,
@@ -13558,7 +13558,7 @@
       "team": "CHE",
       "now_cost": 95,
       "change": -1,
-      "selected_by_percent": "18.1"
+      "selected_by_percent": "18.0"
     },
     {
       "id": 669,
@@ -13702,5 +13702,5 @@
     }
   ],
   "dreamTeamGW": 14,
-  "generated_at": "2026-12-06T16:57:18.334Z"
+  "generated_at": "2026-12-06T23:13:34.041Z"
 }
