@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T07:44:17.177Z",
+  "generated_at": "2026-12-07T21:40:55.134Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
-  "last_synced_gw": 13,
+  "last_synced_gw": 14,
   "managers": [
     {
       "entry": 6404452,
@@ -414,8 +414,8 @@
         8,
         10
       ],
-      "epithet": "Bargain Bin",
-      "epithet_tagline": "Doing it on a shoestring — £97.8m squad",
+      "epithet": "Bottled It",
+      "epithet_tagline": "Rock bottom — GW low of 25 pts",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
       "joining_fee_paid_date": "2026-09-25T06:26:27.762Z",
@@ -562,14 +562,33 @@
           "edited_date": null,
           "edit_history": [],
           "paid_by": "Themba"
+        },
+        {
+          "id": "f_3484324_gw14_bottom",
+          "gw": 14,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW14 (post-hits 35, threshold 38)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-07T21:40:55.071Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
         7,
-        9
+        9,
+        14
       ],
-      "epithet": "Public Enemy #1",
-      "epithet_tagline": "Paid more into the pot than anyone — R200 in fines",
+      "epithet": "Bargain Bin",
+      "epithet_tagline": "Doing it on a shoestring — £100.0m squad",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-09-01T19:46:53.602Z",
@@ -652,15 +671,34 @@
           "edited_by": null,
           "edited_date": null,
           "edit_history": []
+        },
+        {
+          "id": "f_4893790_gw14_bottom",
+          "gw": 14,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW14 (post-hits 38, threshold 38)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-07T21:40:55.071Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
         3,
         5,
-        11
+        11,
+        14
       ],
-      "epithet": "Bottled It",
-      "epithet_tagline": "Rock bottom — GW low of 25 pts",
+      "epithet": "Departure Lounge",
+      "epithet_tagline": "Stuck at the relegation gate — 4 bottom finishes",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
       "joining_fee_paid_date": "2026-09-30T03:52:58.541Z",
@@ -1190,10 +1228,29 @@
           "edited_date": null,
           "edit_history": [],
           "paid_by": "payment"
+        },
+        {
+          "id": "f_194373_gw14_bottom",
+          "gw": 14,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW14 (post-hits 36, threshold 38)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-07T21:40:55.071Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
-        2
+        2,
+        14
       ],
       "epithet": "The Tinkerman",
       "epithet_tagline": "Can't stop fiddling — 15 transfers, 12 hit pts, 13th to show for it",
@@ -1519,8 +1576,8 @@
         5,
         12
       ],
-      "epithet": "Departure Lounge",
-      "epithet_tagline": "Stuck at the relegation gate — 4 bottom finishes",
+      "epithet": "Fee Free",
+      "epithet_tagline": "10 transfers, never once paid a hit",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-08-25T05:10:06.125Z",

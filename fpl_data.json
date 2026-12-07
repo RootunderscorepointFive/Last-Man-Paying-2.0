@@ -100,7 +100,7 @@
     {
       "manager": "Zazi Zuma",
       "team": "Mpendles Finest",
-      "pts": 733,
+      "pts": 735,
       "bottomApps": 0
     },
     {
@@ -185,7 +185,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -195,7 +195,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -221,7 +221,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -231,7 +231,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -267,7 +267,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -303,7 +303,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -329,7 +329,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -339,7 +339,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -365,7 +365,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -375,7 +375,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -401,7 +401,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.9",
+          "ownership": "14.1",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -411,7 +411,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BHA",
             "is_home": true
           },
@@ -447,7 +447,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -483,7 +483,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -509,7 +509,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -519,7 +519,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -545,7 +545,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -555,7 +555,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -581,7 +581,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 39,
-          "ownership": "0.9",
+          "ownership": "0.8",
           "priceChange": 0,
           "live_pts": 0,
           "minutes": 0,
@@ -591,7 +591,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MUN",
             "is_home": false
           },
@@ -617,7 +617,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -627,7 +627,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -663,7 +663,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -689,7 +689,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "5.1",
+          "ownership": "5.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -699,7 +699,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MCI",
             "is_home": true
           },
@@ -830,7 +830,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -866,7 +866,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -892,7 +892,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -902,7 +902,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -938,7 +938,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -964,7 +964,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -974,7 +974,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -1000,7 +1000,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 116,
-          "ownership": "20.3",
+          "ownership": "20.5",
           "priceChange": 0,
           "live_pts": 16,
           "minutes": 90,
@@ -1010,7 +1010,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "COV",
             "is_home": true
           },
@@ -1036,7 +1036,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -1046,7 +1046,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -1072,7 +1072,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.9",
+          "ownership": "14.1",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -1082,7 +1082,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BHA",
             "is_home": true
           },
@@ -1118,7 +1118,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -1144,7 +1144,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -1154,7 +1154,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -1180,7 +1180,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -1190,7 +1190,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -1226,7 +1226,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -1252,7 +1252,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "9.3",
+          "ownership": "9.2",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 45,
@@ -1262,7 +1262,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -1298,7 +1298,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -1334,7 +1334,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -1470,7 +1470,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "FUL",
             "is_home": true
           },
@@ -1506,7 +1506,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -1542,7 +1542,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -1578,7 +1578,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -1614,7 +1614,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -1640,7 +1640,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -1650,7 +1650,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -1686,7 +1686,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "COV",
             "is_home": true
           },
@@ -1712,7 +1712,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -1722,7 +1722,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -1748,7 +1748,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -1758,7 +1758,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -1784,7 +1784,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -1794,7 +1794,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -1830,7 +1830,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -1866,7 +1866,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -1892,7 +1892,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -1902,7 +1902,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -1928,7 +1928,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -1938,7 +1938,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -1964,7 +1964,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 51,
-          "ownership": "3.7",
+          "ownership": "3.8",
           "priceChange": 1,
           "live_pts": 8,
           "minutes": 90,
@@ -1974,7 +1974,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MUN",
             "is_home": false
           },
@@ -2095,7 +2095,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -2105,7 +2105,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -2131,7 +2131,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -2141,7 +2141,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -2167,7 +2167,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -2177,7 +2177,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -2213,7 +2213,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "FUL",
             "is_home": true
           },
@@ -2249,7 +2249,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -2285,7 +2285,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -2311,7 +2311,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -2321,7 +2321,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -2347,7 +2347,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -2357,7 +2357,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -2393,7 +2393,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -2419,7 +2419,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -2429,7 +2429,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -2455,7 +2455,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -2465,7 +2465,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -2501,7 +2501,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -2527,7 +2527,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 75,
-          "ownership": "21.6",
+          "ownership": "21.5",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 13,
@@ -2537,7 +2537,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -2563,7 +2563,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 43,
-          "ownership": "3.5",
+          "ownership": "3.4",
           "priceChange": 0,
           "live_pts": 0,
           "minutes": 0,
@@ -2573,7 +2573,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "AVL",
             "is_home": false
           },
@@ -2609,7 +2609,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -2735,7 +2735,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -2771,7 +2771,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -2807,7 +2807,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -2843,7 +2843,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -2869,7 +2869,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -2879,7 +2879,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -2905,7 +2905,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -2915,7 +2915,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -2941,7 +2941,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "9.3",
+          "ownership": "9.2",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 45,
@@ -2951,7 +2951,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -2987,7 +2987,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -3013,7 +3013,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -3023,7 +3023,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -3059,7 +3059,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -3085,7 +3085,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -3095,7 +3095,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -3131,7 +3131,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -3157,7 +3157,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -3167,7 +3167,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -3193,7 +3193,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -3203,7 +3203,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -3239,7 +3239,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MCI",
             "is_home": true
           },
@@ -3350,7 +3350,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -3360,7 +3360,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -3396,7 +3396,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -3432,7 +3432,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -3468,7 +3468,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -3494,7 +3494,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -3504,7 +3504,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -3530,7 +3530,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 95,
-          "ownership": "18.0",
+          "ownership": "17.9",
           "priceChange": -1,
           "live_pts": 5,
           "minutes": 82,
@@ -3540,7 +3540,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -3566,7 +3566,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -3576,7 +3576,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -3602,7 +3602,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 75,
-          "ownership": "21.6",
+          "ownership": "21.5",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 13,
@@ -3612,7 +3612,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -3648,7 +3648,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -3684,7 +3684,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -3710,7 +3710,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -3720,7 +3720,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -3756,7 +3756,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -3782,7 +3782,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -3792,7 +3792,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -3818,7 +3818,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -3828,7 +3828,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -3864,7 +3864,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MUN",
             "is_home": false
           },
@@ -3975,7 +3975,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -3985,7 +3985,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -4011,7 +4011,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 54,
-          "ownership": "12.0",
+          "ownership": "12.1",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -4021,7 +4021,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -4057,7 +4057,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -4083,7 +4083,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -4093,7 +4093,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -4119,7 +4119,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -4129,7 +4129,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -4155,7 +4155,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -4165,7 +4165,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -4201,7 +4201,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -4227,7 +4227,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -4237,7 +4237,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -4273,7 +4273,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -4299,7 +4299,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 68,
-          "ownership": "31.9",
+          "ownership": "31.7",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -4309,7 +4309,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -4335,7 +4335,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -4345,7 +4345,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -4381,7 +4381,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -4407,7 +4407,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 66,
-          "ownership": "14.9",
+          "ownership": "14.8",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 61,
@@ -4417,7 +4417,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -4453,7 +4453,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NEW",
             "is_home": false
           },
@@ -4479,7 +4479,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 56,
-          "ownership": "2.1",
+          "ownership": "2.0",
           "priceChange": 0,
           "live_pts": 0,
           "minutes": 0,
@@ -4489,7 +4489,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NEW",
             "is_home": false
           },
@@ -4600,7 +4600,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -4610,7 +4610,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -4636,7 +4636,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "3.3",
+          "ownership": "3.2",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 75,
@@ -4646,7 +4646,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -4682,7 +4682,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -4718,7 +4718,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -4744,7 +4744,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -4754,7 +4754,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -4790,7 +4790,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -4826,7 +4826,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -4852,7 +4852,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -4862,7 +4862,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -4888,7 +4888,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -4898,7 +4898,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -4924,7 +4924,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 94,
-          "ownership": "29.1",
+          "ownership": "29.0",
           "priceChange": -1,
           "live_pts": 2,
           "minutes": 63,
@@ -4934,7 +4934,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -4970,7 +4970,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -5006,7 +5006,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -5032,7 +5032,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -5042,7 +5042,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -5078,7 +5078,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -5114,7 +5114,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -5225,7 +5225,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -5235,7 +5235,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -5271,7 +5271,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -5307,7 +5307,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -5343,7 +5343,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -5369,7 +5369,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.9",
+          "ownership": "14.1",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -5379,7 +5379,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BHA",
             "is_home": true
           },
@@ -5405,7 +5405,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -5415,7 +5415,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -5451,7 +5451,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -5477,7 +5477,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -5487,7 +5487,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -5513,7 +5513,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 94,
-          "ownership": "29.1",
+          "ownership": "29.0",
           "priceChange": -1,
           "live_pts": 2,
           "minutes": 63,
@@ -5523,7 +5523,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -5549,7 +5549,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -5559,7 +5559,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -5595,7 +5595,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -5631,7 +5631,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -5657,7 +5657,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -5667,7 +5667,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -5703,7 +5703,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -5739,7 +5739,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -5844,7 +5844,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -5854,7 +5854,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -5890,7 +5890,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -5916,7 +5916,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -5926,7 +5926,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -5952,7 +5952,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 82,
-          "ownership": "28.2",
+          "ownership": "28.3",
           "priceChange": 0,
           "live_pts": 10,
           "minutes": 90,
@@ -5962,7 +5962,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -5998,7 +5998,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -6024,7 +6024,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -6034,7 +6034,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -6060,7 +6060,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -6070,7 +6070,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -6096,7 +6096,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -6106,7 +6106,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -6132,7 +6132,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -6142,7 +6142,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -6168,7 +6168,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 68,
-          "ownership": "31.9",
+          "ownership": "31.7",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -6178,7 +6178,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -6214,7 +6214,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -6250,7 +6250,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -6286,7 +6286,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -6312,7 +6312,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 42,
-          "ownership": "4.9",
+          "ownership": "5.0",
           "priceChange": 0,
           "live_pts": 0,
           "minutes": 0,
@@ -6322,7 +6322,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "AVL",
             "is_home": false
           },
@@ -6358,7 +6358,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MUN",
             "is_home": false
           },
@@ -6479,7 +6479,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -6489,7 +6489,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -6515,7 +6515,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -6525,7 +6525,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -6561,7 +6561,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -6597,7 +6597,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -6633,7 +6633,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -6659,7 +6659,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -6669,7 +6669,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -6695,7 +6695,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -6705,7 +6705,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -6741,7 +6741,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -6777,7 +6777,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -6803,7 +6803,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -6813,7 +6813,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -6839,7 +6839,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -6849,7 +6849,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -6875,7 +6875,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -6885,7 +6885,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -6911,7 +6911,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.9",
+          "ownership": "14.1",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -6921,7 +6921,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BHA",
             "is_home": true
           },
@@ -6957,7 +6957,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -6993,7 +6993,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -7109,7 +7109,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "10.3",
+          "ownership": "10.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -7119,7 +7119,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -7155,7 +7155,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -7191,7 +7191,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -7227,7 +7227,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -7263,7 +7263,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -7289,7 +7289,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -7299,7 +7299,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -7325,7 +7325,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -7335,7 +7335,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -7361,7 +7361,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -7371,7 +7371,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -7407,7 +7407,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -7433,7 +7433,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "31.9",
+          "ownership": "31.7",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -7443,7 +7443,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -7469,7 +7469,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -7479,7 +7479,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -7515,7 +7515,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -7551,7 +7551,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MCI",
             "is_home": true
           },
@@ -7587,7 +7587,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MUN",
             "is_home": false
           },
@@ -7623,7 +7623,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -7744,7 +7744,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -7754,7 +7754,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -7790,7 +7790,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -7826,7 +7826,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -7862,7 +7862,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -7888,7 +7888,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -7898,7 +7898,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -7924,7 +7924,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -7934,7 +7934,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -7960,7 +7960,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -7970,7 +7970,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -7996,7 +7996,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "9.3",
+          "ownership": "9.2",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 45,
@@ -8006,7 +8006,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -8032,7 +8032,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "31.9",
+          "ownership": "31.7",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -8042,7 +8042,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -8068,7 +8068,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -8078,7 +8078,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -8114,7 +8114,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -8150,7 +8150,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -8176,7 +8176,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -8186,7 +8186,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -8212,7 +8212,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "5.1",
+          "ownership": "5.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -8222,7 +8222,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MCI",
             "is_home": true
           },
@@ -8248,7 +8248,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -8258,7 +8258,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -8384,7 +8384,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -8394,7 +8394,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -8430,7 +8430,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -8466,7 +8466,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -8502,7 +8502,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -8528,7 +8528,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -8538,7 +8538,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -8564,7 +8564,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -8574,7 +8574,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -8610,7 +8610,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -8646,7 +8646,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -8682,7 +8682,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -8718,7 +8718,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -8744,7 +8744,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -8754,7 +8754,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -8790,7 +8790,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -8826,7 +8826,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -8852,7 +8852,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 55,
-          "ownership": "5.7",
+          "ownership": "5.6",
           "priceChange": 0,
           "live_pts": 1,
           "minutes": 11,
@@ -8862,7 +8862,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -8888,7 +8888,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 46,
-          "ownership": "5.1",
+          "ownership": "5.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -8898,7 +8898,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MCI",
             "is_home": true
           },
@@ -9009,7 +9009,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -9019,7 +9019,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -9045,7 +9045,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -9055,7 +9055,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -9091,7 +9091,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -9117,7 +9117,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -9127,7 +9127,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -9153,7 +9153,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -9163,7 +9163,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -9189,7 +9189,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -9199,7 +9199,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -9225,7 +9225,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -9235,7 +9235,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -9271,7 +9271,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -9297,7 +9297,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 79,
-          "ownership": "13.9",
+          "ownership": "14.1",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -9307,7 +9307,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BHA",
             "is_home": true
           },
@@ -9343,7 +9343,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -9369,7 +9369,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "31.9",
+          "ownership": "31.7",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -9379,7 +9379,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -9415,7 +9415,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -9451,7 +9451,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -9487,7 +9487,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -9523,7 +9523,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -9639,7 +9639,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "10.3",
+          "ownership": "10.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -9649,7 +9649,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -9675,7 +9675,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "17.1",
+          "ownership": "17.2",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -9685,7 +9685,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -9721,7 +9721,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -9747,7 +9747,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -9757,7 +9757,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -9793,7 +9793,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -9819,7 +9819,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -9829,7 +9829,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -9855,7 +9855,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -9865,7 +9865,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -9891,7 +9891,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -9901,7 +9901,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -9937,7 +9937,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -9963,7 +9963,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -9973,7 +9973,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -9999,7 +9999,7 @@
           "is_captain": true,
           "is_vice_captain": false,
           "cost": 63,
-          "ownership": "24.0",
+          "ownership": "24.2",
           "priceChange": 1,
           "live_pts": 13,
           "minutes": 90,
@@ -10009,7 +10009,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -10035,7 +10035,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -10045,7 +10045,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -10081,7 +10081,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -10117,7 +10117,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "MUN",
             "is_home": false
           },
@@ -10153,7 +10153,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LEE",
             "is_home": false
           },
@@ -10224,7 +10224,7 @@
         36,
         37,
         52,
-        43
+        45
       ],
       "gwHits": [
         0,
@@ -10266,7 +10266,7 @@
           "event": 14
         }
       ],
-      "total": 733,
+      "total": 735,
       "currentCaptain": "Haaland",
       "activeChip": "freehit",
       "currentPicks": [
@@ -10289,7 +10289,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -10304,42 +10304,6 @@
             "yellow": 0,
             "red": 0,
             "saves": 7
-          }
-        },
-        {
-          "id": 201,
-          "name": "Muñoz",
-          "position": 2,
-          "code": 247348,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "cost": 52,
-          "ownership": "3.8",
-          "priceChange": 0,
-          "live_pts": 6,
-          "minutes": 90,
-          "started": true,
-          "is_effective_captain": false,
-          "effective_multiplier": 1,
-          "fixture": {
-            "kickoff_time": "2026-12-05T17:30:00Z",
-            "started": true,
-            "finished": false,
-            "opponent": "BHA",
-            "is_home": true
-          },
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "bonus": 0,
-            "cleanSheet": true,
-            "ownGoals": 0,
-            "penSaved": 0,
-            "penMissed": 0,
-            "yellow": 0,
-            "red": 0,
-            "saves": 0
           }
         },
         {
@@ -10361,44 +10325,8 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
-            "is_home": false
-          },
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "bonus": 0,
-            "cleanSheet": false,
-            "ownGoals": 0,
-            "penSaved": 0,
-            "penMissed": 0,
-            "yellow": 0,
-            "red": 0,
-            "saves": 0
-          }
-        },
-        {
-          "id": 6,
-          "name": "Saliba",
-          "position": 2,
-          "code": 462424,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "cost": 59,
-          "ownership": "0.9",
-          "priceChange": 0,
-          "live_pts": 0,
-          "minutes": 0,
-          "started": true,
-          "is_effective_captain": false,
-          "effective_multiplier": 1,
-          "fixture": {
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "started": true,
-            "finished": false,
-            "opponent": "TOT",
             "is_home": false
           },
           "stats": {
@@ -10433,7 +10361,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -10442,6 +10370,78 @@
             "assists": 0,
             "bonus": 0,
             "cleanSheet": true,
+            "ownGoals": 0,
+            "penSaved": 0,
+            "penMissed": 0,
+            "yellow": 0,
+            "red": 0,
+            "saves": 0
+          }
+        },
+        {
+          "id": 201,
+          "name": "Muñoz",
+          "position": 2,
+          "code": 247348,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "cost": 52,
+          "ownership": "3.8",
+          "priceChange": 0,
+          "live_pts": 6,
+          "minutes": 90,
+          "started": true,
+          "is_effective_captain": false,
+          "effective_multiplier": 1,
+          "fixture": {
+            "kickoff_time": "2026-12-05T17:30:00Z",
+            "started": true,
+            "finished": true,
+            "opponent": "BHA",
+            "is_home": true
+          },
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "bonus": 0,
+            "cleanSheet": true,
+            "ownGoals": 0,
+            "penSaved": 0,
+            "penMissed": 0,
+            "yellow": 0,
+            "red": 0,
+            "saves": 0
+          }
+        },
+        {
+          "id": 67,
+          "name": "Rayan",
+          "position": 3,
+          "code": 499604,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "cost": 63,
+          "ownership": "2.1",
+          "priceChange": 0,
+          "live_pts": 2,
+          "minutes": 62,
+          "started": true,
+          "is_effective_captain": false,
+          "effective_multiplier": 1,
+          "fixture": {
+            "kickoff_time": "2026-12-05T15:00:00Z",
+            "started": true,
+            "finished": true,
+            "opponent": "HUL",
+            "is_home": true
+          },
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "bonus": 0,
+            "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
             "penMissed": 0,
@@ -10469,7 +10469,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -10477,42 +10477,6 @@
             "goals": 0,
             "assists": 1,
             "bonus": 2,
-            "cleanSheet": false,
-            "ownGoals": 0,
-            "penSaved": 0,
-            "penMissed": 0,
-            "yellow": 0,
-            "red": 0,
-            "saves": 0
-          }
-        },
-        {
-          "id": 15,
-          "name": "Ødegaard",
-          "position": 3,
-          "code": 184029,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "cost": 66,
-          "ownership": "14.9",
-          "priceChange": 0,
-          "live_pts": 2,
-          "minutes": 61,
-          "started": true,
-          "is_effective_captain": false,
-          "effective_multiplier": 1,
-          "fixture": {
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "started": true,
-            "finished": false,
-            "opponent": "TOT",
-            "is_home": false
-          },
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "bonus": 0,
             "cleanSheet": false,
             "ownGoals": 0,
             "penSaved": 0,
@@ -10541,7 +10505,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -10559,6 +10523,78 @@
           }
         },
         {
+          "id": 15,
+          "name": "Ødegaard",
+          "position": 3,
+          "code": 184029,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "cost": 66,
+          "ownership": "14.8",
+          "priceChange": 0,
+          "live_pts": 2,
+          "minutes": 61,
+          "started": true,
+          "is_effective_captain": false,
+          "effective_multiplier": 1,
+          "fixture": {
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "started": true,
+            "finished": true,
+            "opponent": "TOT",
+            "is_home": false
+          },
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "bonus": 0,
+            "cleanSheet": false,
+            "ownGoals": 0,
+            "penSaved": 0,
+            "penMissed": 0,
+            "yellow": 0,
+            "red": 0,
+            "saves": 0
+          }
+        },
+        {
+          "id": 379,
+          "name": "Isak",
+          "position": 4,
+          "code": 219168,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "cost": 94,
+          "ownership": "29.0",
+          "priceChange": -1,
+          "live_pts": 2,
+          "minutes": 63,
+          "started": true,
+          "is_effective_captain": false,
+          "effective_multiplier": 1,
+          "fixture": {
+            "kickoff_time": "2026-12-05T12:30:00Z",
+            "started": true,
+            "finished": true,
+            "opponent": "CHE",
+            "is_home": false
+          },
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "bonus": 0,
+            "cleanSheet": false,
+            "ownGoals": 0,
+            "penSaved": 0,
+            "penMissed": 0,
+            "yellow": 0,
+            "red": 0,
+            "saves": 0
+          }
+        },
+        {
           "id": 166,
           "name": "N.Jackson",
           "position": 4,
@@ -10567,7 +10603,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 71,
-          "ownership": "33.5",
+          "ownership": "33.3",
           "priceChange": -1,
           "live_pts": 1,
           "minutes": 59,
@@ -10577,7 +10613,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -10613,48 +10649,12 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
           "stats": {
             "goals": 1,
-            "assists": 0,
-            "bonus": 0,
-            "cleanSheet": false,
-            "ownGoals": 0,
-            "penSaved": 0,
-            "penMissed": 0,
-            "yellow": 0,
-            "red": 0,
-            "saves": 0
-          }
-        },
-        {
-          "id": 379,
-          "name": "Isak",
-          "position": 4,
-          "code": 219168,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "cost": 94,
-          "ownership": "29.1",
-          "priceChange": -1,
-          "live_pts": 2,
-          "minutes": 63,
-          "started": true,
-          "is_effective_captain": false,
-          "effective_multiplier": 1,
-          "fixture": {
-            "kickoff_time": "2026-12-05T12:30:00Z",
-            "started": true,
-            "finished": false,
-            "opponent": "CHE",
-            "is_home": false
-          },
-          "stats": {
-            "goals": 0,
             "assists": 0,
             "bonus": 0,
             "cleanSheet": false,
@@ -10685,7 +10685,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CRY",
             "is_home": true
           },
@@ -10721,7 +10721,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "AVL",
             "is_home": false
           },
@@ -10739,27 +10739,27 @@
           }
         },
         {
-          "id": 67,
-          "name": "Rayan",
-          "position": 3,
-          "code": 499604,
+          "id": 6,
+          "name": "Saliba",
+          "position": 2,
+          "code": 462424,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "cost": 63,
-          "ownership": "2.2",
+          "cost": 59,
+          "ownership": "0.9",
           "priceChange": 0,
-          "live_pts": 2,
-          "minutes": 62,
+          "live_pts": 0,
+          "minutes": 0,
           "started": false,
           "is_effective_captain": false,
           "effective_multiplier": 0,
           "fixture": {
-            "kickoff_time": "2026-12-05T15:00:00Z",
+            "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
-            "opponent": "HUL",
-            "is_home": true
+            "finished": true,
+            "opponent": "TOT",
+            "is_home": false
           },
           "stats": {
             "goals": 0,
@@ -10793,7 +10793,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T16:35:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "COV",
             "is_home": true
           },
@@ -10812,7 +10812,14 @@
         }
       ],
       "squadValue": 997,
-      "automaticSubs": [],
+      "automaticSubs": [
+        {
+          "entry": 5275613,
+          "element_in": 67,
+          "element_out": 6,
+          "event": 14
+        }
+      ],
       "gwRanks": [
         8,
         18,
@@ -10843,7 +10850,7 @@
         8,
         19,
         8,
-        12
+        11
       ]
     },
     {
@@ -10909,7 +10916,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -10919,7 +10926,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -10955,7 +10962,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -10991,7 +10998,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -11027,7 +11034,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "ARS",
             "is_home": true
           },
@@ -11053,7 +11060,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -11063,7 +11070,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -11089,7 +11096,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 64,
-          "ownership": "21.1",
+          "ownership": "21.4",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 90,
@@ -11099,7 +11106,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -11135,7 +11142,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -11161,7 +11168,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -11171,7 +11178,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -11197,7 +11204,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "11.0",
+          "ownership": "11.1",
           "priceChange": 0,
           "live_pts": 8,
           "minutes": 90,
@@ -11207,7 +11214,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "FUL",
             "is_home": true
           },
@@ -11233,7 +11240,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 94,
-          "ownership": "29.1",
+          "ownership": "29.0",
           "priceChange": -1,
           "live_pts": 2,
           "minutes": 63,
@@ -11243,7 +11250,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -11279,7 +11286,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -11305,7 +11312,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 48,
-          "ownership": "26.6",
+          "ownership": "26.7",
           "priceChange": 0,
           "live_pts": 9,
           "minutes": 90,
@@ -11315,7 +11322,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -11351,7 +11358,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -11387,7 +11394,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -11423,7 +11430,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NEW",
             "is_home": false
           },
@@ -11473,7 +11480,7 @@
         4,
         10,
         14,
-        11
+        12
       ]
     },
     {
@@ -11534,7 +11541,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 52,
-          "ownership": "10.3",
+          "ownership": "10.2",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -11544,7 +11551,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -11580,7 +11587,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -11616,7 +11623,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T14:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "SUN",
             "is_home": true
           },
@@ -11642,7 +11649,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 57,
-          "ownership": "42.0",
+          "ownership": "41.9",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 60,
@@ -11652,7 +11659,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -11678,7 +11685,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 80,
-          "ownership": "43.8",
+          "ownership": "43.5",
           "priceChange": -1,
           "live_pts": 3,
           "minutes": 90,
@@ -11688,7 +11695,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "LIV",
             "is_home": true
           },
@@ -11714,7 +11721,7 @@
           "is_captain": false,
           "is_vice_captain": true,
           "cost": 80,
-          "ownership": "33.1",
+          "ownership": "33.3",
           "priceChange": 1,
           "live_pts": 2,
           "minutes": 82,
@@ -11724,7 +11731,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -11750,7 +11757,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 70,
-          "ownership": "38.1",
+          "ownership": "38.0",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 75,
@@ -11760,7 +11767,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -11796,7 +11803,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -11822,7 +11829,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 94,
-          "ownership": "29.1",
+          "ownership": "29.0",
           "priceChange": -1,
           "live_pts": 2,
           "minutes": 63,
@@ -11832,7 +11839,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T12:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "CHE",
             "is_home": false
           },
@@ -11868,7 +11875,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T20:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BRE",
             "is_home": false
           },
@@ -11894,7 +11901,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 68,
-          "ownership": "31.9",
+          "ownership": "31.7",
           "priceChange": 0,
           "live_pts": 2,
           "minutes": 90,
@@ -11904,7 +11911,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "HUL",
             "is_home": true
           },
@@ -11930,7 +11937,7 @@
           "is_captain": false,
           "is_vice_captain": false,
           "cost": 62,
-          "ownership": "42.8",
+          "ownership": "42.7",
           "priceChange": 0,
           "live_pts": 3,
           "minutes": 90,
@@ -11940,7 +11947,7 @@
           "fixture": {
             "kickoff_time": "2026-12-06T16:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "TOT",
             "is_home": false
           },
@@ -11976,7 +11983,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "IPS",
             "is_home": true
           },
@@ -12012,7 +12019,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T15:00:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "BOU",
             "is_home": false
           },
@@ -12048,7 +12055,7 @@
           "fixture": {
             "kickoff_time": "2026-12-05T17:30:00Z",
             "started": true,
-            "finished": false,
+            "finished": true,
             "opponent": "NFO",
             "is_home": false
           },
@@ -12538,7 +12545,7 @@
       "code": 201658,
       "position": 3,
       "cost": 70,
-      "fpl_pct": "38.1",
+      "fpl_pct": "38.0",
       "count": 17
     },
     {
@@ -12565,7 +12572,7 @@
       "code": 517052,
       "position": 4,
       "cost": 71,
-      "fpl_pct": "33.5",
+      "fpl_pct": "33.3",
       "count": 15
     },
     {
@@ -12574,7 +12581,7 @@
       "code": 494595,
       "position": 3,
       "cost": 80,
-      "fpl_pct": "33.1",
+      "fpl_pct": "33.3",
       "count": 13
     },
     {
@@ -12583,7 +12590,7 @@
       "code": 466075,
       "position": 2,
       "cost": 57,
-      "fpl_pct": "42.0",
+      "fpl_pct": "41.9",
       "count": 11
     },
     {
@@ -12592,7 +12599,7 @@
       "code": 244850,
       "position": 3,
       "cost": 80,
-      "fpl_pct": "43.8",
+      "fpl_pct": "43.5",
       "count": 10
     },
     {
@@ -12601,7 +12608,7 @@
       "code": 154561,
       "position": 1,
       "cost": 62,
-      "fpl_pct": "42.8",
+      "fpl_pct": "42.7",
       "count": 9
     },
     {
@@ -12610,7 +12617,7 @@
       "code": 177815,
       "position": 4,
       "cost": 63,
-      "fpl_pct": "24.0",
+      "fpl_pct": "24.2",
       "count": 9
     },
     {
@@ -12619,7 +12626,7 @@
       "code": 487838,
       "position": 2,
       "cost": 52,
-      "fpl_pct": "17.1",
+      "fpl_pct": "17.2",
       "count": 8
     },
     {
@@ -12628,7 +12635,7 @@
       "code": 489639,
       "position": 1,
       "cost": 48,
-      "fpl_pct": "26.6",
+      "fpl_pct": "26.7",
       "count": 7
     },
     {
@@ -12637,7 +12644,7 @@
       "code": 201666,
       "position": 3,
       "cost": 64,
-      "fpl_pct": "21.1",
+      "fpl_pct": "21.4",
       "count": 7
     },
     {
@@ -12646,7 +12653,7 @@
       "code": 444102,
       "position": 4,
       "cost": 68,
-      "fpl_pct": "31.9",
+      "fpl_pct": "31.7",
       "count": 6
     },
     {
@@ -12664,7 +12671,7 @@
       "code": 219168,
       "position": 4,
       "cost": 94,
-      "fpl_pct": "29.1",
+      "fpl_pct": "29.0",
       "count": 5
     },
     {
@@ -12673,7 +12680,7 @@
       "code": 222531,
       "position": 3,
       "cost": 79,
-      "fpl_pct": "13.9",
+      "fpl_pct": "14.1",
       "count": 5
     },
     {
@@ -12754,7 +12761,7 @@
       "code": 432720,
       "position": 1,
       "cost": 52,
-      "fpl_pct": "10.3",
+      "fpl_pct": "10.2",
       "count": 3
     },
     {
@@ -12772,7 +12779,7 @@
       "code": 614071,
       "position": 3,
       "cost": 63,
-      "fpl_pct": "9.3",
+      "fpl_pct": "9.2",
       "count": 3
     },
     {
@@ -12790,7 +12797,7 @@
       "code": 191866,
       "position": 2,
       "cost": 46,
-      "fpl_pct": "5.1",
+      "fpl_pct": "5.2",
       "count": 3
     },
     {
@@ -12799,7 +12806,7 @@
       "code": 466052,
       "position": 3,
       "cost": 75,
-      "fpl_pct": "21.6",
+      "fpl_pct": "21.5",
       "count": 2
     },
     {
@@ -12817,7 +12824,7 @@
       "code": 184029,
       "position": 3,
       "cost": 66,
-      "fpl_pct": "14.9",
+      "fpl_pct": "14.8",
       "count": 2
     },
     {
@@ -12889,7 +12896,7 @@
       "code": 226597,
       "position": 2,
       "cost": 82,
-      "fpl_pct": "28.2",
+      "fpl_pct": "28.3",
       "count": 1
     },
     {
@@ -12898,7 +12905,7 @@
       "code": 141746,
       "position": 3,
       "cost": 116,
-      "fpl_pct": "20.3",
+      "fpl_pct": "20.5",
       "count": 1
     },
     {
@@ -12907,7 +12914,7 @@
       "code": 244851,
       "position": 3,
       "cost": 95,
-      "fpl_pct": "18.0",
+      "fpl_pct": "17.9",
       "count": 1
     },
     {
@@ -12943,7 +12950,7 @@
       "code": 610799,
       "position": 2,
       "cost": 54,
-      "fpl_pct": "12.0",
+      "fpl_pct": "12.1",
       "count": 1
     },
     {
@@ -12970,7 +12977,7 @@
       "code": 586309,
       "position": 4,
       "cost": 57,
-      "fpl_pct": "11.0",
+      "fpl_pct": "11.1",
       "count": 1
     },
     {
@@ -12988,7 +12995,7 @@
       "code": 647850,
       "position": 4,
       "cost": 55,
-      "fpl_pct": "5.7",
+      "fpl_pct": "5.6",
       "count": 1
     },
     {
@@ -13015,7 +13022,7 @@
       "code": 108413,
       "position": 3,
       "cost": 42,
-      "fpl_pct": "4.9",
+      "fpl_pct": "5.0",
       "count": 1
     },
     {
@@ -13064,6 +13071,15 @@
       "count": 1
     },
     {
+      "id": 183,
+      "name": "Rudoni",
+      "code": 480457,
+      "position": 3,
+      "cost": 51,
+      "fpl_pct": "3.8",
+      "count": 1
+    },
+    {
       "id": 201,
       "name": "Muñoz",
       "code": 247348,
@@ -13073,21 +13089,12 @@
       "count": 1
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "code": 480457,
-      "position": 3,
-      "cost": 51,
-      "fpl_pct": "3.7",
-      "count": 1
-    },
-    {
       "id": 204,
       "name": "Mitchell",
       "code": 244723,
       "position": 2,
       "cost": 43,
-      "fpl_pct": "3.5",
+      "fpl_pct": "3.4",
       "count": 1
     },
     {
@@ -13096,7 +13103,7 @@
       "code": 220627,
       "position": 2,
       "cost": 46,
-      "fpl_pct": "3.3",
+      "fpl_pct": "3.2",
       "count": 1
     },
     {
@@ -13141,7 +13148,7 @@
       "code": 499604,
       "position": 3,
       "cost": 63,
-      "fpl_pct": "2.2",
+      "fpl_pct": "2.1",
       "count": 1
     },
     {
@@ -13159,7 +13166,7 @@
       "code": 484420,
       "position": 3,
       "cost": 56,
-      "fpl_pct": "2.1",
+      "fpl_pct": "2.0",
       "count": 1
     },
     {
@@ -13208,20 +13215,20 @@
       "count": 1
     },
     {
-      "id": 623,
-      "name": "Bentley",
-      "code": 79602,
-      "position": 1,
-      "cost": 39,
-      "fpl_pct": "0.9",
-      "count": 1
-    },
-    {
       "id": 149,
       "name": "Colwill",
       "code": 460028,
       "position": 2,
       "cost": 48,
+      "fpl_pct": "0.8",
+      "count": 1
+    },
+    {
+      "id": 623,
+      "name": "Bentley",
+      "code": 79602,
+      "position": 1,
+      "cost": 39,
       "fpl_pct": "0.8",
       "count": 1
     },
@@ -13260,9 +13267,9 @@
       "code": 201666,
       "position": 3,
       "now_cost": 64,
-      "transfers_in": 158627,
-      "transfers_out": 4440,
-      "selected_by_percent": "21.1"
+      "transfers_in": 189855,
+      "transfers_out": 5969,
+      "selected_by_percent": "21.4"
     },
     {
       "id": 346,
@@ -13270,9 +13277,9 @@
       "code": 177815,
       "position": 4,
       "now_cost": 63,
-      "transfers_in": 154049,
-      "transfers_out": 10809,
-      "selected_by_percent": "24.0"
+      "transfers_in": 177929,
+      "transfers_out": 14016,
+      "selected_by_percent": "24.2"
     },
     {
       "id": 366,
@@ -13280,9 +13287,9 @@
       "code": 494595,
       "position": 3,
       "now_cost": 80,
-      "transfers_in": 139246,
-      "transfers_out": 13952,
-      "selected_by_percent": "33.1"
+      "transfers_in": 167708,
+      "transfers_out": 16935,
+      "selected_by_percent": "33.3"
     },
     {
       "id": 426,
@@ -13290,19 +13297,9 @@
       "code": 141746,
       "position": 3,
       "now_cost": 116,
-      "transfers_in": 77462,
-      "transfers_out": 6577,
-      "selected_by_percent": "20.3"
-    },
-    {
-      "id": 428,
-      "name": "Cunha",
-      "code": 430871,
-      "position": 3,
-      "now_cost": 77,
-      "transfers_in": 73217,
-      "transfers_out": 2830,
-      "selected_by_percent": "5.6"
+      "transfers_in": 92979,
+      "transfers_out": 7671,
+      "selected_by_percent": "20.5"
     },
     {
       "id": 480,
@@ -13310,9 +13307,19 @@
       "code": 222531,
       "position": 3,
       "now_cost": 79,
-      "transfers_in": 70843,
-      "transfers_out": 8984,
-      "selected_by_percent": "13.9"
+      "transfers_in": 90032,
+      "transfers_out": 10915,
+      "selected_by_percent": "14.1"
+    },
+    {
+      "id": 428,
+      "name": "Cunha",
+      "code": 430871,
+      "position": 3,
+      "now_cost": 77,
+      "transfers_in": 88594,
+      "transfers_out": 3366,
+      "selected_by_percent": "5.8"
     },
     {
       "id": 504,
@@ -13320,49 +13327,9 @@
       "code": 610799,
       "position": 2,
       "now_cost": 54,
-      "transfers_in": 49648,
-      "transfers_out": 3439,
-      "selected_by_percent": "12.0"
-    },
-    {
-      "id": 411,
-      "name": "Haaland",
-      "code": 223094,
-      "position": 4,
-      "now_cost": 158,
-      "transfers_in": 40586,
-      "transfers_out": 6873,
-      "selected_by_percent": "77.0"
-    },
-    {
-      "id": 223,
-      "name": "Mateta",
-      "code": 231747,
-      "position": 4,
-      "now_cost": 63,
-      "transfers_in": 39875,
-      "transfers_out": 990,
-      "selected_by_percent": "1.5"
-    },
-    {
-      "id": 79,
-      "name": "Evanilson",
-      "code": 444102,
-      "position": 4,
-      "now_cost": 68,
-      "transfers_in": 38126,
-      "transfers_out": 71264,
-      "selected_by_percent": "31.9"
-    },
-    {
-      "id": 183,
-      "name": "Rudoni",
-      "code": 480457,
-      "position": 3,
-      "now_cost": 51,
-      "transfers_in": 37409,
-      "transfers_out": 3541,
-      "selected_by_percent": "3.7"
+      "transfers_in": 62137,
+      "transfers_out": 4222,
+      "selected_by_percent": "12.1"
     },
     {
       "id": 4,
@@ -13370,9 +13337,29 @@
       "code": 226597,
       "position": 2,
       "now_cost": 82,
-      "transfers_in": 36779,
-      "transfers_out": 11077,
-      "selected_by_percent": "28.2"
+      "transfers_in": 48755,
+      "transfers_out": 12341,
+      "selected_by_percent": "28.3"
+    },
+    {
+      "id": 183,
+      "name": "Rudoni",
+      "code": 480457,
+      "position": 3,
+      "now_cost": 51,
+      "transfers_in": 47806,
+      "transfers_out": 4309,
+      "selected_by_percent": "3.8"
+    },
+    {
+      "id": 223,
+      "name": "Mateta",
+      "code": 231747,
+      "position": 4,
+      "now_cost": 63,
+      "transfers_in": 47564,
+      "transfers_out": 1281,
+      "selected_by_percent": "1.6"
     },
     {
       "id": 249,
@@ -13380,9 +13367,29 @@
       "code": 586309,
       "position": 4,
       "now_cost": 57,
-      "transfers_in": 36686,
-      "transfers_out": 17878,
-      "selected_by_percent": "11.0"
+      "transfers_in": 47096,
+      "transfers_out": 20545,
+      "selected_by_percent": "11.1"
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "code": 223094,
+      "position": 4,
+      "now_cost": 158,
+      "transfers_in": 46908,
+      "transfers_out": 8755,
+      "selected_by_percent": "77.0"
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "code": 444102,
+      "position": 4,
+      "now_cost": 68,
+      "transfers_in": 45234,
+      "transfers_out": 88228,
+      "selected_by_percent": "31.7"
     },
     {
       "id": 109,
@@ -13390,9 +13397,9 @@
       "code": 489639,
       "position": 1,
       "now_cost": 48,
-      "transfers_in": 35665,
-      "transfers_out": 3239,
-      "selected_by_percent": "26.6"
+      "transfers_in": 44269,
+      "transfers_out": 4038,
+      "selected_by_percent": "26.7"
     },
     {
       "id": 115,
@@ -13400,29 +13407,9 @@
       "code": 465730,
       "position": 2,
       "now_cost": 57,
-      "transfers_in": 33219,
-      "transfers_out": 6611,
+      "transfers_in": 41155,
+      "transfers_out": 8384,
       "selected_by_percent": "52.3"
-    },
-    {
-      "id": 379,
-      "name": "Isak",
-      "code": 219168,
-      "position": 4,
-      "now_cost": 94,
-      "transfers_in": 30071,
-      "transfers_out": 76029,
-      "selected_by_percent": "29.1"
-    },
-    {
-      "id": 368,
-      "name": "Szoboszlai",
-      "code": 424876,
-      "position": 3,
-      "now_cost": 69,
-      "transfers_in": 29868,
-      "transfers_out": 14603,
-      "selected_by_percent": "17.7"
     },
     {
       "id": 106,
@@ -13430,9 +13417,29 @@
       "code": 502500,
       "position": 4,
       "now_cost": 77,
-      "transfers_in": 29246,
-      "transfers_out": 2411,
-      "selected_by_percent": "6.1"
+      "transfers_in": 39593,
+      "transfers_out": 3020,
+      "selected_by_percent": "6.2"
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "code": 219168,
+      "position": 4,
+      "now_cost": 94,
+      "transfers_in": 36807,
+      "transfers_out": 88011,
+      "selected_by_percent": "29.0"
+    },
+    {
+      "id": 368,
+      "name": "Szoboszlai",
+      "code": 424876,
+      "position": 3,
+      "now_cost": 69,
+      "transfers_in": 36381,
+      "transfers_out": 17996,
+      "selected_by_percent": "17.7"
     },
     {
       "id": 87,
@@ -13440,19 +13447,19 @@
       "code": 191866,
       "position": 2,
       "now_cost": 46,
-      "transfers_in": 27236,
-      "transfers_out": 2903,
-      "selected_by_percent": "5.1"
+      "transfers_in": 34801,
+      "transfers_out": 3670,
+      "selected_by_percent": "5.2"
     },
     {
-      "id": 334,
-      "name": "Muharemović",
-      "code": 522047,
-      "position": 2,
-      "now_cost": 53,
-      "transfers_in": 26344,
-      "transfers_out": 7535,
-      "selected_by_percent": "11.7"
+      "id": 295,
+      "name": "McBurnie",
+      "code": 169432,
+      "position": 4,
+      "now_cost": 56,
+      "transfers_in": 31145,
+      "transfers_out": 9935,
+      "selected_by_percent": "3.2"
     }
   ],
   "nextGW": 15,
@@ -13476,7 +13483,7 @@
       "team": "COV",
       "now_cost": 51,
       "change": 1,
-      "selected_by_percent": "3.7"
+      "selected_by_percent": "3.8"
     },
     {
       "id": 346,
@@ -13486,7 +13493,7 @@
       "team": "LEE",
       "now_cost": 63,
       "change": 1,
-      "selected_by_percent": "24.0"
+      "selected_by_percent": "24.2"
     },
     {
       "id": 366,
@@ -13496,7 +13503,7 @@
       "team": "LIV",
       "now_cost": 80,
       "change": 1,
-      "selected_by_percent": "33.1"
+      "selected_by_percent": "33.3"
     },
     {
       "id": 368,
@@ -13526,7 +13533,7 @@
       "team": "NEW",
       "now_cost": 52,
       "change": 1,
-      "selected_by_percent": "17.1"
+      "selected_by_percent": "17.2"
     },
     {
       "id": 453,
@@ -13536,7 +13543,7 @@
       "team": "NEW",
       "now_cost": 64,
       "change": 1,
-      "selected_by_percent": "21.1"
+      "selected_by_percent": "21.4"
     }
   ],
   "priceFallers": [
@@ -13588,7 +13595,7 @@
       "team": "AVL",
       "now_cost": 71,
       "change": -1,
-      "selected_by_percent": "33.5"
+      "selected_by_percent": "33.3"
     },
     {
       "id": 71,
@@ -13638,7 +13645,7 @@
       "team": "CHE",
       "now_cost": 80,
       "change": -1,
-      "selected_by_percent": "43.8"
+      "selected_by_percent": "43.5"
     }
   ],
   "dreamTeam": [
@@ -13732,5 +13739,5 @@
     }
   ],
   "dreamTeamGW": 14,
-  "generated_at": "2026-12-07T07:44:16.688Z"
+  "generated_at": "2026-12-07T21:40:54.701Z"
 }
