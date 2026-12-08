@@ -989,23 +989,26 @@ function editFineFlow(preName){
     bodyHtml:`
       <div><label for="tm-mgr">Manager</label><select class="sel" id="tm-mgr">${mgrOptions(preName)}</select></div>
       <div><label for="tm-fine">Fine</label><select class="sel" id="tm-fine"></select></div>
-      <div style="display:flex;gap:10px"><div style="flex:1"><label for="tm-amt">Amount (R)</label><input type="text" id="tm-amt" inputmode="numeric"></div></div>
+      <div style="display:flex;gap:10px"><div style="flex:1"><label for="tm-amt">Amount (R)</label><input type="text" id="tm-amt" inputmode="numeric"></div>
+        <div style="flex:1"><label for="tm-type">Type</label><select class="sel" id="tm-type">
+          <option value="losers_fine">losers fine</option><option value="disciplinary">disciplinary</option><option value="late_payment">late payment</option><option value="adjustment">adjustment</option><option value="other">other</option></select></div></div>
       <div><label for="tm-reason">Reason</label><input type="text" id="tm-reason"></div>
       <div><label for="tm-note">What changed & why (required)</label><input type="text" id="tm-note" placeholder="e.g. corrected amount typo"></div>`,
     onSubmit: async (pass)=>{
-      const name=$('#tm-mgr').value, fineId=$('#tm-fine').value, amount=$('#tm-amt').value.trim(), reason=$('#tm-reason').value.trim(), note=$('#tm-note').value.trim();
+      const name=$('#tm-mgr').value, fineId=$('#tm-fine').value, amount=$('#tm-amt').value.trim(), type=$('#tm-type').value, reason=$('#tm-reason').value.trim(), note=$('#tm-note').value.trim();
       if(!fineId){ $('#tm-err').textContent='No fine selected.'; return; }
       if(!note){ $('#tm-err').textContent='Edit note is required.'; return; }
       try {
-        await postAction('/api/edit-fine',{password:pass,name,fineId,amount,reason,note});
+        await postAction('/api/edit-fine',{password:pass,name,fineId,amount,reason,type,note});
         const m=MANAGERS.find(x=>x.name===name);
         if(m){ const f=m.fines.find(x=>x.id===fineId);
           if(f){ const now=new Date().toISOString();
-            const before={amount:f.amount,reason:f.reason};
+            const before={amount:f.amount,reason:f.reason,type:f.type};
             if(amount!=null && amount!=='' && Number(amount)>0) f.amount=Number(amount);
             if(reason && reason.trim()) f.reason=reason.trim();
+            if(type) f.type=type;
             f.edited_by='treasurer'; f.edited_date=now;
-            const after={amount:f.amount,reason:f.reason};
+            const after={amount:f.amount,reason:f.reason,type:f.type};
             f.edit_history=f.edit_history||[];
             f.edit_history.push({at:now,by:'treasurer',note,before,after}); } }
         if(refreshMoneyViews) refreshMoneyViews();
@@ -1014,7 +1017,7 @@ function editFineFlow(preName){
       catch(err){ onErr(err); }
     }
   });
-  const sync=()=>{ const f=activeFines($('#tm-mgr').value).find(x=>x.id===$('#tm-fine').value); if(f){ $('#tm-amt').value=f.amount; $('#tm-reason').value=f.reason||''; } };
+  const sync=()=>{ const f=activeFines($('#tm-mgr').value).find(x=>x.id===$('#tm-fine').value); if(f){ $('#tm-amt').value=f.amount; $('#tm-type').value=f.type||'other'; $('#tm-reason').value=f.reason||''; } };
   const fill=()=>{ const fs=activeFines($('#tm-mgr').value); $('#tm-fine').innerHTML = fs.length ? fs.map(f=>`<option value="${f.id}">${fineLabel(f)}</option>`).join('') : '<option value="">no active fines</option>'; sync(); };
   $('#tm-mgr').onchange=fill; $('#tm-fine').onchange=sync; fill();
 }
