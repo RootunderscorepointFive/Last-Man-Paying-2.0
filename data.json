@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T04:53:36.517Z",
+  "generated_at": "2026-12-16T00:59:47.167Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
-  "last_synced_gw": 14,
+  "last_synced_gw": 15,
   "managers": [
     {
       "entry": 6404452,
@@ -171,13 +171,32 @@
           "edited_date": null,
           "edit_history": [],
           "paid_by": "payment"
+        },
+        {
+          "id": "f_3801396_gw15_bottom",
+          "gw": 15,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW15 (post-hits 55, threshold 58)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-16T00:59:47.109Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
-        1
+        1,
+        15
       ],
-      "epithet": "Steady Eddie",
-      "epithet_tagline": "Steadiest scorer — swings of only ±12.1",
+      "epithet": "Bargain Bin",
+      "epithet_tagline": "Doing it on a shoestring — £98.8m squad",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
       "joining_fee_paid_date": "2026-09-24T05:43:17.861Z",
@@ -322,8 +341,8 @@
         }
       ],
       "bottom_finishes": [],
-      "epithet": "The Phoenix",
-      "epithet_tagline": "Rose from the ashes — climbed 7 places",
+      "epithet": "The Hoarder",
+      "epithet_tagline": "Hoarded 8 chips, never played them",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-08-25T05:07:47.358Z"
@@ -406,16 +425,35 @@
           "edited_by": null,
           "edited_date": null,
           "edit_history": []
+        },
+        {
+          "id": "f_3490103_gw15_bottom",
+          "gw": 15,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW15 (post-hits 52, threshold 58)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-16T00:59:47.109Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
         4,
         6,
         8,
-        10
+        10,
+        15
       ],
-      "epithet": "Bottled It",
-      "epithet_tagline": "Rock bottom — GW low of 25 pts",
+      "epithet": "Departure Lounge",
+      "epithet_tagline": "Stuck at the relegation gate — 5 bottom finishes",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
       "joining_fee_paid_date": "2026-09-25T06:26:27.762Z",
@@ -689,16 +727,35 @@
           "edited_by": null,
           "edited_date": null,
           "edit_history": []
+        },
+        {
+          "id": "f_4893790_gw15_bottom",
+          "gw": 15,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW15 (post-hits 55, threshold 58)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-16T00:59:47.109Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
         3,
         5,
         11,
-        14
+        14,
+        15
       ],
-      "epithet": "The Hoarder",
-      "epithet_tagline": "Hoarded 7 chips, never played them",
+      "epithet": "The Regular",
+      "epithet_tagline": "Most bottom finishes — 5 of 38",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
       "joining_fee_paid_date": "2026-09-30T03:52:58.541Z",
@@ -1015,16 +1072,35 @@
           "edited_by": null,
           "edited_date": null,
           "edit_history": []
+        },
+        {
+          "id": "f_4370096_gw15_bottom",
+          "gw": 15,
+          "amount": 100,
+          "type": "bottom",
+          "status": "confirmed",
+          "reason": "LMP bottom-3 — GW15 (post-hits 58, threshold 58)",
+          "paid_date": null,
+          "reversed": false,
+          "reversed_reason": null,
+          "reversed_by": null,
+          "reversed_date": null,
+          "added_by": "fpl-api",
+          "added_date": "2026-12-16T00:59:47.109Z",
+          "edited_by": null,
+          "edited_date": null,
+          "edit_history": []
         }
       ],
       "bottom_finishes": [
         3,
         6,
         10,
-        13
+        13,
+        15
       ],
       "epithet": "The Fugitive",
-      "epithet_tagline": "Owes the pot the most — R2000",
+      "epithet_tagline": "Owes the pot the most — R2100",
       "credits": 0
     },
     {
@@ -1185,7 +1261,7 @@
         11
       ],
       "epithet": "The Chef's Special",
-      "epithet_tagline": "League leader — 978 pts",
+      "epithet_tagline": "League leader — 982 pts",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-08-25T05:08:29.170Z"
@@ -1248,8 +1324,8 @@
       "joining_fee_paid": true,
       "fines": [],
       "bottom_finishes": [],
-      "epithet": "Big Spender",
-      "epithet_tagline": "Priciest squad in the league — £101.9m",
+      "epithet": "Bottled It",
+      "epithet_tagline": "Rock bottom — GW low of 28 pts",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-08-25T05:08:51.225Z"
@@ -1373,8 +1449,8 @@
         5,
         13
       ],
-      "epithet": "Bargain Bin",
-      "epithet_tagline": "Doing it on a shoestring — £100.7m squad",
+      "epithet": "Big Spender",
+      "epithet_tagline": "Priciest squad in the league — £100.7m",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-09-01T05:41:19.772Z",
@@ -1534,8 +1610,8 @@
         9,
         12
       ],
-      "epithet": "The Regular",
-      "epithet_tagline": "Most bottom finishes — 5 of 38",
+      "epithet": "Steady Eddie",
+      "epithet_tagline": "Steadiest scorer — swings of only ±11.8",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
       "joining_fee_paid_date": "2026-09-14T15:21:51.236Z"
@@ -1626,8 +1702,8 @@
         5,
         12
       ],
-      "epithet": "Departure Lounge",
-      "epithet_tagline": "Stuck at the relegation gate — 4 bottom finishes",
+      "epithet": "The Phoenix",
+      "epithet_tagline": "Rose from the ashes — climbed 6 places",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
       "joining_fee_paid_date": "2026-08-25T05:10:06.125Z",
