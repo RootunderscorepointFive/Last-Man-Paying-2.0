@@ -87,5 +87,14 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "LMP sync: GW fines + live points [skip ci]"
-            git push
+            # Retry the push: a brief network blip reaching github.com from the
+            # runner (seen 18 Dec 2026, "Could not connect to server") otherwise
+            # fails the whole run even though every step before it worked.
+            for attempt in 1 2 3; do
+              if git push; then exit 0; fi
+              echo "Push attempt $attempt failed; retrying in $((attempt * 15))s..."
+              sleep $((attempt * 15))
+            done
+            echo "Push failed after 3 attempts."
+            exit 1
           fi
