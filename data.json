@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:05:08.512Z",
+  "generated_at": "2026-12-24T18:05:31.946Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 16,
@@ -751,7 +751,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW11 (post-hits 25, threshold 27)",
-          "paid_date": null,
+          "paid_date": "2026-12-24T18:05:31.946Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -760,7 +760,8 @@
           "added_date": "2026-11-24T16:40:06.324Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_4893790_gw14_bottom",
@@ -769,7 +770,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW14 (post-hits 38, threshold 38)",
-          "paid_date": null,
+          "paid_date": "2026-12-24T18:05:31.946Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -778,7 +779,8 @@
           "added_date": "2026-12-07T21:40:55.071Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_4893790_gw15_bottom",
@@ -787,7 +789,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW15 (post-hits 55, threshold 58)",
-          "paid_date": null,
+          "paid_date": "2026-12-24T18:05:31.946Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -796,7 +798,8 @@
           "added_date": "2026-12-16T00:59:47.109Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         }
       ],
       "bottom_finishes": [
@@ -828,6 +831,33 @@
               "kind": "fine",
               "id": "f_4893790_gw5_bottom",
               "gw": 5,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        },
+        {
+          "id": "p_4893790_1798135531969",
+          "amount": 300,
+          "date": "2026-12-24T18:05:31.946Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_4893790_gw11_bottom",
+              "gw": 11,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_4893790_gw14_bottom",
+              "gw": 14,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_4893790_gw15_bottom",
+              "gw": 15,
               "amount": 100
             }
           ],
