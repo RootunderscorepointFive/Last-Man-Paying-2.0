@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:02:59.524Z",
+  "generated_at": "2026-12-24T18:03:32.610Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 16,
@@ -1333,7 +1333,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW11 (post-hits 26, threshold 27)",
-          "paid_date": null,
+          "paid_date": "2026-12-24T18:03:32.610Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -1342,7 +1342,8 @@
           "added_date": "2026-11-24T16:40:06.324Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         }
       ],
       "bottom_finishes": [
@@ -1352,7 +1353,24 @@
       "epithet_tagline": "League leader — 1,078 pts",
       "credits": 0,
       "joining_fee_paid_by": "treasurer",
-      "joining_fee_paid_date": "2026-08-25T05:08:29.170Z"
+      "joining_fee_paid_date": "2026-08-25T05:08:29.170Z",
+      "payments": [
+        {
+          "id": "p_3805612_1798135412610",
+          "amount": 100,
+          "date": "2026-12-24T18:03:32.610Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_3805612_gw11_bottom",
+              "gw": 11,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        }
+      ]
     },
     {
       "entry": 6255346,
