@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:37:40.691Z",
+  "generated_at": "2026-12-24T18:02:04.993Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 16,
@@ -108,7 +108,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW10 (post-hits 49, threshold 57)",
-          "paid_date": null,
+          "paid_date": "2026-12-24T18:02:04.993Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -117,7 +117,8 @@
           "added_date": "2026-11-09T15:58:15.929Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         }
       ],
       "bottom_finishes": [
@@ -140,6 +141,21 @@
               "kind": "fine",
               "id": "f_6404452_gw2_bottom",
               "gw": 2,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        },
+        {
+          "id": "p_6404452_1798135325017",
+          "amount": 100,
+          "date": "2026-12-24T18:02:04.993Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_6404452_gw10_bottom",
+              "gw": 10,
               "amount": 100
             }
           ],
