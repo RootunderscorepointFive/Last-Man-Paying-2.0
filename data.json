@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:50:40.003Z",
+  "generated_at": "2026-12-31T08:53:13.162Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 17,
@@ -2213,7 +2213,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW7 (post-hits 55, threshold 55)",
-          "paid_date": null,
+          "paid_date": "2026-12-31T08:53:13.162Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -2222,7 +2222,8 @@
           "added_date": "2026-10-20T16:46:07.387Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_770193_gw8_bottom",
@@ -2231,7 +2232,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW8 (post-hits 18, threshold 31)",
-          "paid_date": null,
+          "paid_date": "2026-12-31T08:53:13.162Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -2240,7 +2241,8 @@
           "added_date": "2026-10-26T19:08:26.903Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_770193_gw11_bottom",
@@ -2308,7 +2310,30 @@
       "epithet_tagline": "Most volatile scorer — swings of ±20.9",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
-      "joining_fee_paid_date": "2026-10-01T17:44:29.002Z"
+      "joining_fee_paid_date": "2026-10-01T17:44:29.002Z",
+      "payments": [
+        {
+          "id": "p_770193_1798707193187",
+          "amount": 200,
+          "date": "2026-12-31T08:53:13.162Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_770193_gw7_bottom",
+              "gw": 7,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_770193_gw8_bottom",
+              "gw": 8,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        }
+      ]
     }
   ],
   "email_log": [
