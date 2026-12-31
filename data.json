@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:52:25.445Z",
+  "generated_at": "2026-12-31T15:55:33.520Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 18,
@@ -1911,7 +1911,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW10 (post-hits 57, threshold 57)",
-          "paid_date": null,
+          "paid_date": "2026-12-31T15:55:33.520Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -1920,7 +1920,8 @@
           "added_date": "2026-11-09T15:58:15.929Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         }
       ],
       "bottom_finishes": [
@@ -1930,7 +1931,24 @@
       "epithet_tagline": "One big week — season-high 117, forgettable rest",
       "credits": 0,
       "joining_fee_paid_by": "Themba",
-      "joining_fee_paid_date": "2026-09-29T06:03:16.251Z"
+      "joining_fee_paid_date": "2026-09-29T06:03:16.251Z",
+      "payments": [
+        {
+          "id": "p_112702_1798732533520",
+          "amount": 100,
+          "date": "2026-12-31T15:55:33.520Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_112702_gw10_bottom",
+              "gw": 10,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        }
+      ]
     },
     {
       "entry": 5275613,
