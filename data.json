@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:54:15.447Z",
+  "generated_at": "2026-12-31T08:54:47.836Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 17,
@@ -984,7 +984,7 @@
       "entry": 4370096,
       "name": "Lethu Mkhwanazi",
       "team": "You Know Fernandes",
-      "joining_fee_paid": false,
+      "joining_fee_paid": true,
       "fines": [
         {
           "id": "f_4370096_gw3_bottom",
@@ -1352,7 +1352,9 @@
       ],
       "epithet": "The Fugitive",
       "epithet_tagline": "Owes the pot the most — R2550",
-      "credits": 0
+      "credits": 0,
+      "joining_fee_paid_by": "Themba",
+      "joining_fee_paid_date": "2026-12-31T08:54:47.836Z"
     },
     {
       "entry": 6934465,
