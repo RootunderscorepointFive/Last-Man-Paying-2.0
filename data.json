@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:53:13.162Z",
+  "generated_at": "2026-12-31T08:53:42.409Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 17,
@@ -2251,7 +2251,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW11 (post-hits 26, threshold 27)",
-          "paid_date": null,
+          "paid_date": "2026-12-31T08:53:42.409Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -2260,7 +2260,8 @@
           "added_date": "2026-11-24T16:40:06.324Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_770193_gw12_bottom",
@@ -2328,6 +2329,21 @@
               "kind": "fine",
               "id": "f_770193_gw8_bottom",
               "gw": 8,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        },
+        {
+          "id": "p_770193_1798707222443",
+          "amount": 100,
+          "date": "2026-12-31T08:53:42.409Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_770193_gw11_bottom",
+              "gw": 11,
               "amount": 100
             }
           ],
