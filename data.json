@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:53:42.409Z",
+  "generated_at": "2026-12-31T08:54:15.447Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 17,
@@ -2270,7 +2270,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW12 (post-hits 41, threshold 41)",
-          "paid_date": null,
+          "paid_date": "2026-12-31T08:54:15.447Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -2279,7 +2279,8 @@
           "added_date": "2026-11-30T21:09:19.605Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_770193_gw17_bottom",
@@ -2288,7 +2289,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW17 (post-hits 54, threshold 56)",
-          "paid_date": null,
+          "paid_date": "2026-12-31T08:54:15.447Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -2297,7 +2298,8 @@
           "added_date": "2026-12-28T15:04:07.571Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         }
       ],
       "bottom_finishes": [
@@ -2344,6 +2346,27 @@
               "kind": "fine",
               "id": "f_770193_gw11_bottom",
               "gw": 11,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        },
+        {
+          "id": "p_770193_1798707255470",
+          "amount": 200,
+          "date": "2026-12-31T08:54:15.447Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_770193_gw12_bottom",
+              "gw": 12,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_770193_gw17_bottom",
+              "gw": 17,
               "amount": 100
             }
           ],
