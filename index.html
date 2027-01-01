@@ -42,10 +42,13 @@
   .topbar .brand { display: flex; align-items: center; line-height: 0; position: relative; }
   .topbar .brand .brand-logo { height: 52px; width: auto; display: block; }
   .xmas-hat { position: absolute; top: -13px; left: -4px; width: 30px; height: auto; transform: rotate(-18deg); z-index: 2; }
-  .xmas-lights { display: flex; justify-content: space-evenly; align-items: center; padding: 3px 16px; background: var(--bg-2); border-bottom: 1px solid var(--border); }
-  .xmas-lights .bulb { width: 6px; height: 6px; border-radius: 50%; animation: twinkle 1.6s ease-in-out infinite; }
+  .party-hat { position: absolute; top: -12px; left: -2px; width: 24px; height: auto; transform: rotate(-16deg); z-index: 2; }
+  .festive-lights { display: flex; justify-content: space-evenly; align-items: center; padding: 3px 16px; background: var(--bg-2); border-bottom: 1px solid var(--border); }
+  /* [hidden] alone doesn't hide an inline SVG, and loses to display:flex */
+  .xmas-hat[hidden], .party-hat[hidden], .festive-lights[hidden] { display: none; }
+  .festive-lights .bulb { width: 6px; height: 6px; border-radius: 50%; animation: twinkle 1.6s ease-in-out infinite; }
   @keyframes twinkle { 0%,100%{ opacity: 0.35; filter: brightness(0.8); } 50%{ opacity: 1; filter: brightness(1.5); } }
-  @media (prefers-reduced-motion: reduce){ .xmas-lights .bulb{ animation: none; opacity: 0.9; } }
+  @media (prefers-reduced-motion: reduce){ .festive-lights .bulb{ animation: none; opacity: 0.9; } }
   @media (max-width: 560px){ .topbar .brand .brand-logo { height: 44px; } }
   .topbar .right { display: flex; gap: 18px; color: var(--dim); flex-wrap:wrap; }
   .topbar .right strong { color: var(--text); margin-left: 6px; }
@@ -57,6 +60,12 @@
   .snowflake { position: absolute; top: -5vh; color: var(--text); opacity: 0.85; user-select: none; animation: snowfall linear infinite; }
   @keyframes snowfall { to { transform: translateY(110vh) translateX(var(--drift, 0px)); } }
   @media (prefers-reduced-motion: reduce) { .snowflake { animation: none; display: none; } }
+
+  /* New Year — confetti reuses the .snowfall layer; fireworks draw on a canvas */
+  .confetti { position: absolute; top: -5vh; width: 7px; height: 12px; opacity: 0.85; animation: confetti linear infinite; }
+  @keyframes confetti { to { transform: translate(var(--drift, 0px), 110vh) rotate3d(1, 0.6, 0.3, 1080deg); } }
+  .fireworks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 6; }
+  @media (prefers-reduced-motion: reduce) { .confetti { animation: none; display: none; } }
 
   /* Ticker */
   .ticker { background: var(--bg-2); border-bottom: 1px solid var(--border); overflow: hidden; height: 32px; position: relative;
@@ -322,8 +331,10 @@
   .rules-meta { padding:12px 0 2px; color:var(--dim); font-size:10px; letter-spacing:1.5px; text-transform:uppercase; }
   .offseason { background:rgba(var(--amber-rgb),0.09); border-bottom:1px solid #6a4a14; color:var(--amber); font-size:11px; letter-spacing:1px; padding:9px 16px; text-transform:uppercase; }
   .offseason strong { color:var(--text); font-weight:700; }
-  .xmas-banner { background:linear-gradient(90deg, rgba(var(--green-rgb),0.16), rgba(255,93,93,0.16)); border-bottom:1px solid var(--green-dim); color:var(--text); font-size:12px; letter-spacing:1px; padding:10px 16px; text-align:center; font-weight:600; }
-  .xmas-banner strong { color:var(--red); font-weight:700; }
+  .festive-banner { background:linear-gradient(90deg, rgba(var(--green-rgb),0.16), rgba(255,93,93,0.16)); border-bottom:1px solid var(--green-dim); color:var(--text); font-size:12px; letter-spacing:1px; padding:10px 16px; text-align:center; font-weight:600; }
+  .festive-banner.newyear { background:linear-gradient(90deg, rgba(var(--amber-rgb),0.10), rgba(var(--amber-rgb),0.30), rgba(var(--amber-rgb),0.10)); border-bottom-color:var(--amber); }
+  .festive-banner.newyear strong { color:var(--amber-bright); }
+  .festive-banner strong { color:var(--red); font-weight:700; }
 
   /* ── The Run In ── */
   .ri-shell { padding:0; overflow:hidden; }
@@ -418,6 +429,11 @@
       <path d="M4,58 Q50,46 96,54 Q96,70 90,73 Q50,82 12,73 Q4,68 4,58 Z" fill="#F4F6F8"/>
       <circle cx="90" cy="30" r="10" fill="#F4F6F8"/>
     </svg>
+    <svg class="party-hat" id="party-hat" viewBox="0 0 60 80" aria-hidden="true" hidden>
+      <path d="M30,14 L54,72 Q30,82 6,72 Z" fill="#FFB224"/>
+      <path d="M23,31 L39,36 L43,46 L18,42 Z M14,52 L48,58 L52,67 L10,62 Z" fill="#08090C"/>
+      <circle cx="30" cy="11" r="9" fill="#F4F6F8"/>
+    </svg>
     <svg class="brand-logo" viewBox="0 0 560 140" role="img" aria-label="LMP, Last Man Paying, Terminal">
       <style>
         .disp{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-weight:700;}
@@ -453,7 +469,7 @@
     <span>SAST <strong id="tb-clock">--:--:--</strong></span>
   </div>
 </div>
-<div class="xmas-lights" id="xmas-lights" aria-hidden="true" hidden></div>
+<div class="festive-lights" id="festive-lights" aria-hidden="true" hidden></div>
 
 <div class="ticker" aria-label="Latest gameweek scores ticker">
   <div class="ticker-track" id="ticker" aria-hidden="false"></div>
@@ -470,7 +486,7 @@
 </nav>
 </header>
 <div id="offseason" class="offseason" hidden>● 2026/27 hasn't kicked off — registered teams are listed below; live scores &amp; fines begin rolling in after GW1. Head to <strong>The Run In</strong> for last season's story.</div>
-<div id="xmas-banner" class="xmas-banner" hidden>&#127876; Merry Christmas from Last Man Paying! <strong id="xmas-countdown"></strong></div>
+<div id="festive-banner" class="festive-banner" hidden><span id="festive-msg"></span> <strong id="festive-sub"></strong></div>
 
 <main id="main">
   <section id="panel-standings" role="tabpanel" aria-labelledby="tab-standings" tabindex="0">
@@ -688,10 +704,10 @@ const firstName = n => (n||'').trim().split(/\s+/)[0] || n;
 const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const COL = { amber: cssVar('--amber'), green: cssVar('--green'), red: cssVar('--red'), blue: cssVar('--blue') };
 
-// ── December festive mode — one date check, shared by the banner, ticker,
-// snowfall, logo recolor and string lights below. No toggle, nothing to
-// remember to revert in January — it just comes back next December.
-const IS_XMAS = new Date().getMonth() === 11;
+// ── Festive seasons — one date check, shared by the banner, ticker, lights and
+// falling bits below. Each switches itself on and off every year.
+const FESTIVE = (d => d.getMonth() === 11 ? 'xmas' : d.getMonth() === 0 && d.getDate() <= 10 ? 'newyear' : null)(new Date());
+const IS_XMAS = FESTIVE === 'xmas', IS_NEWYEAR = FESTIVE === 'newyear';
 const xmasCountdownText = () => {
   const today = new Date();
   const xmasDay = new Date(today.getFullYear(), 11, 25);
@@ -741,8 +757,9 @@ tick(); setInterval(tick, 1000);
   document.documentElement.style.setProperty('--amber-rgb', '232,69,60');
 
   // Countdown banner
-  $('#xmas-countdown').textContent = xmasCountdownText();
-  $('#xmas-banner').hidden = false;
+  $('#festive-msg').textContent = '🎄 Merry Christmas from Last Man Paying!';
+  $('#festive-sub').textContent = xmasCountdownText();
+  $('#festive-banner').hidden = false;
 
   // Logo: swap the amber frame/arrow/cursor to a festive red (the 3 small
   // green/amber/red accent squares stay put — they're a separate motif, not
@@ -756,7 +773,7 @@ tick(); setInterval(tick, 1000);
   });
 
   // String lights along the nav
-  const lights = document.getElementById('xmas-lights');
+  const lights = document.getElementById('festive-lights');
   if (lights) {
     const BULB_COLORS = ['#E8453C', '#3DDC97', '#FFD866'];
     for (let i = 0; i < 48; i++) {
@@ -787,6 +804,76 @@ tick(); setInterval(tick, 1000);
     f.style.setProperty('--drift', (Math.random() * 80 - 40) + 'px');
     layer.appendChild(f);
   }
+})();
+
+// ── New Year mode (1–10 January). Keeps the normal amber accent: it's already gold. ──
+(function(){
+  if (!IS_NEWYEAR) return;
+  const COLORS = ['#FFB224', '#FFD866', '#F4F6F8', '#3DDC97', '#5EAAFF'];
+  const pick = () => COLORS[Math.floor(Math.random() * COLORS.length)];
+
+  $('#festive-msg').textContent = '🎆 Happy New Year from Last Man Paying!';
+  $('#festive-sub').textContent = `Welcome to ${new Date().getFullYear()} 🥂`;
+  $('#festive-banner').classList.add('newyear');
+  $('#festive-banner').hidden = false;
+  $('#party-hat').removeAttribute('hidden');
+
+  const lights = $('#festive-lights');
+  for (let i = 0; i < 48; i++) {
+    const b = document.createElement('span');
+    b.className = 'bulb';
+    b.style.background = ['#FFB224', '#F4F6F8', '#FFD866'][i % 3];
+    b.style.animationDelay = '-' + (Math.random() * 1.6) + 's';
+    lights.appendChild(b);
+  }
+  lights.hidden = false;
+
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const layer = document.createElement('div');
+  layer.className = 'snowfall'; layer.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < 60; i++) {
+    const c = document.createElement('div');
+    c.className = 'confetti';
+    c.style.left = (Math.random() * 100) + 'vw';
+    c.style.background = pick();
+    c.style.animationDuration = (8 + Math.random() * 9) + 's';
+    c.style.animationDelay = '-' + (Math.random() * 17) + 's';
+    c.style.setProperty('--drift', (Math.random() * 120 - 60) + 'px');
+    layer.appendChild(c);
+  }
+  document.body.appendChild(layer);
+
+  // Opening fireworks only: they stop after 8s so the tables stay readable.
+  const cv = document.createElement('canvas');
+  cv.className = 'fireworks'; cv.setAttribute('aria-hidden', 'true');
+  cv.width = innerWidth; cv.height = innerHeight;
+  document.body.appendChild(cv);
+  const ctx = cv.getContext('2d');
+  let sparks = [], start = null, last = 0, nextBurst = 0;
+  const burst = () => {
+    const x = cv.width * (0.1 + Math.random() * 0.8), y = cv.height * (0.12 + Math.random() * 0.45), color = pick();
+    for (let i = 0; i < 70; i++) {
+      const ang = Math.random() * Math.PI * 2, v = 60 + Math.random() * 200;
+      sparks.push({ x, y, vx: Math.cos(ang) * v, vy: Math.sin(ang) * v, life: 1, color });
+    }
+  };
+  const frame = t => {
+    if (start === null) start = last = t;
+    const dt = Math.min((t - last) / 1000, 0.05), age = t - start; last = t;
+    if (age < 8000 && age >= nextBurst) { burst(); nextBurst = age + 350 + Math.random() * 350; }
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    sparks = sparks.filter(p => (p.life -= dt * 0.7) > 0);
+    for (const p of sparks) {
+      p.vy += 90 * dt; p.vx *= 0.985; p.vy *= 0.985;
+      ctx.globalAlpha = p.life; ctx.strokeStyle = p.color; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(p.x, p.y);
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      ctx.lineTo(p.x - p.vx * 0.05, p.y - p.vy * 0.05); ctx.stroke();
+    }
+    if (age < 8000 || sparks.length) requestAnimationFrame(frame); else cv.remove();
+  };
+  requestAnimationFrame(frame);
 })();
 
 // ── TREASURER ACTIONS (top-level so buttons work regardless of data load) ──
@@ -1306,8 +1393,9 @@ Promise.all([
     const arrow = d==null?'':d>=0?'▲ ':'▼ ';
     return `<span class="tick"><span class="sym">${sym(x.name)}</span><span class="val">${x.s}</span><span class="chg ${cls}">${d==null?'':arrow+Math.abs(d)}</span></span>`;
   }).join('');
-  const xmasTick = IS_XMAS ? `<span class="tick"><span class="val">🎄 ${xmasCountdownText()}</span></span>` : '';
-  $('#ticker').innerHTML = ticks + xmasTick + ticks + xmasTick; // duplicate for seamless loop
+  const festiveMsg = IS_XMAS ? `🎄 ${xmasCountdownText()}` : IS_NEWYEAR ? `🎆 Happy New Year ${new Date().getFullYear()}!` : '';
+  const festiveTick = festiveMsg ? `<span class="tick"><span class="val">${festiveMsg}</span></span>` : '';
+  $('#ticker').innerHTML = (ticks + festiveTick).repeat(2); // duplicate for seamless loop
 
   // bottom-3 (unique-threshold rule)
   const uniq = [...new Set(scores.map(x=>x.s))].sort((a,b)=>a-b);
