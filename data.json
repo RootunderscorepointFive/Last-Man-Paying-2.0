@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:35:03.110Z",
+  "generated_at": "2027-01-01T18:35:09.420Z",
   "source": "season reset: 2025-26 archived -> 2026-27 opened",
   "current_season": "2026-27",
   "last_synced_gw": 18,
@@ -546,7 +546,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW6 (post-hits 51, threshold 54)",
-          "paid_date": null,
+          "paid_date": "2027-01-01T18:35:09.420Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -555,7 +555,8 @@
           "added_date": "2026-10-13T18:05:56.511Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_3490103_gw8_bottom",
@@ -564,7 +565,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW8 (post-hits 25, threshold 31)",
-          "paid_date": null,
+          "paid_date": "2027-01-01T18:35:09.420Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -573,7 +574,8 @@
           "added_date": "2026-10-26T19:08:26.903Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_3490103_gw10_bottom",
@@ -582,7 +584,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW10 (post-hits 55, threshold 57)",
-          "paid_date": null,
+          "paid_date": "2027-01-01T18:35:09.420Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -591,7 +593,8 @@
           "added_date": "2026-11-09T15:58:15.929Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_3490103_gw15_bottom",
@@ -600,7 +603,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW15 (post-hits 52, threshold 58)",
-          "paid_date": null,
+          "paid_date": "2027-01-01T18:35:09.420Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -609,7 +612,8 @@
           "added_date": "2026-12-16T00:59:47.109Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         },
         {
           "id": "f_3490103_gw17_bottom",
@@ -618,7 +622,7 @@
           "type": "bottom",
           "status": "confirmed",
           "reason": "LMP bottom-3 — GW17 (post-hits 53, threshold 56)",
-          "paid_date": null,
+          "paid_date": "2027-01-01T18:35:09.420Z",
           "reversed": false,
           "reversed_reason": null,
           "reversed_by": null,
@@ -627,7 +631,8 @@
           "added_date": "2026-12-28T15:04:07.571Z",
           "edited_by": null,
           "edited_date": null,
-          "edit_history": []
+          "edit_history": [],
+          "paid_by": "payment"
         }
       ],
       "bottom_finishes": [
@@ -654,6 +659,45 @@
               "kind": "fine",
               "id": "f_3490103_gw4_bottom",
               "gw": 4,
+              "amount": 100
+            }
+          ],
+          "credit_after": 0
+        },
+        {
+          "id": "p_3490103_1798828509439",
+          "amount": 500,
+          "date": "2027-01-01T18:35:09.420Z",
+          "recorded_by": "Themba",
+          "allocated": [
+            {
+              "kind": "fine",
+              "id": "f_3490103_gw6_bottom",
+              "gw": 6,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_3490103_gw8_bottom",
+              "gw": 8,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_3490103_gw10_bottom",
+              "gw": 10,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_3490103_gw15_bottom",
+              "gw": 15,
+              "amount": 100
+            },
+            {
+              "kind": "fine",
+              "id": "f_3490103_gw17_bottom",
+              "gw": 17,
               "amount": 100
             }
           ],
